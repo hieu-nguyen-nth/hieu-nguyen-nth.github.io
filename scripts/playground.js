@@ -1,0 +1,1 @@
+/* The homepage content is now fully visible. No focus selector or extra UI is needed. */

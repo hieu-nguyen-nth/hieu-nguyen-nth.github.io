@@ -9,7 +9,7 @@ def head(title,description):
 def nav():
  return '''<header class="site-header"><a class="wordmark" href="../index.html" aria-label="Hieu Nguyen home">hieu<span class="wordmark-dot">.</span></a><nav aria-label="Main navigation"><a href="../index.html#top">Profile</a><a href="../index.html#work">Projects</a><a href="../index.html#experience">Experience</a><a href="https://substack.com/@hieutnguyen">Blog ↗</a><a href="../index.html#contact">Connect ↗</a></nav></header>'''
 def footer():
- return '''<footer><a class="wordmark" href="../index.html">hieu<span class="wordmark-dot">.</span></a><p>Curiosity, craft, and a wider perspective.</p><a href="../llms.txt">llms.txt ↗</a></footer></body></html>'''
+ return '''<footer><a class="wordmark" href="../index.html">hieu<span class="wordmark-dot">.</span></a><p>Hieu Nguyen · Product manager</p><a href="../llms.txt">llms.txt ↗</a></footer></body></html>'''
 def flow(d):
  steps=''
  for i,(owners,title,body,tools) in enumerate(d['steps'],1):
@@ -57,3 +57,5 @@ print(f'Built {len(p["projects"])} project case studies and {len(p["career_stori
 # Keep the reading experience in sync with the same career-story evidence.
 import runpy
 runpy.run_path(str(R/'scripts/build-story-experience.py'))
+# Apply the final visual system without changing the source evidence.
+runpy.run_path(str(R/'scripts/build-playground.py'))
