@@ -25,7 +25,7 @@
   "experience": [
     {
       "organization": "Cake by VPBank",
-      "role": "Senior Technical Product Manager (L5)",
+      "role": "Senior Technical Product Manager",
       "period": "2025–2026",
       "summary": "Led stock-trading and travel launches, including a travel mini-app that generated $45K in six months. Also shipped AI-assisted transfers and configurable risk capabilities."
     },
@@ -35,7 +35,6 @@
       "period": "2023–2025",
       "summary": "Expanded lending capacity from $2M to $20M through a platform now connecting 5+ lenders. Launched QR Pay-Later, redesigned the lending core, and partnered with Data Science on ML risk screening that halved manual-review work.",
       "additional_bullets": [
-        "Cut decision-making time 40% by standardizing product data collection and consolidating fragmented data into self-serve SQL dashboards for product and leadership teams to track performance and prioritize improvements.",
         "Earned Rising Star Award and promotion to Principal Product Manager by mentoring 3 PMs and streamlining Jira roadmap intake and shared roadmap prioritization to accelerate reviews and improve cross-functional alignment."
       ]
     },
@@ -532,6 +531,48 @@
         "Customer research",
         "Product analytics",
         "Hypothesis correction"
+      ]
+    },
+    {
+      "id": "fundiin-analytics",
+      "company": "Fundiin",
+      "title": "Build product analytics around the decisions teams need to make",
+      "tag": "PRODUCT ANALYTICS · TEAM ENABLEMENT",
+      "metric": "40%",
+      "metric_label": "less time to make product decisions",
+      "problem": "Product tracking had grown through ad hoc logs and queries against the operational database. Leadership relied on manual Excel analysis, while other teams depended on developers to extract and interpret data.",
+      "decision": "I started with the questions Product and leadership needed to answer, then defined event-tracking conventions, cohort definitions, and dashboard requirements. I worked with Engineering on implementation and built self-serve SQL dashboards with guidance teams could use.",
+      "outcome": "Standardized collection and self-serve SQL dashboards reduced product decision-making time by 40%. Product and leadership teams could track performance and prioritize improvements with shared definitions and less dependence on developer-led data extraction.",
+      "detail_page": "stories/fundiin-analytics.html",
+      "home_anchor": "company-fundiin",
+      "actions": [
+        [
+          "Started with the decisions",
+          "Worked from the goals and questions Product and leadership needed to answer before deciding what additional data to collect. This replaced an approach driven by whichever logs and database fields were already available."
+        ],
+        [
+          "Defined a tracking convention",
+          "Specified which events and properties should be recorded, what they were intended to measure, and how cohort definitions related to the analysis. The convention gave teams a shared basis for tracking and interpretation."
+        ],
+        [
+          "Connected the plan to implementation",
+          "Worked with Engineering to implement the tracking requirements and made the collection plan consistent with the questions the dashboards needed to answer. My role connected product goals, event design, and delivery."
+        ],
+        [
+          "Built self-serve SQL dashboards",
+          "Consolidated fragmented product data into dashboards for performance tracking and prioritization. Leadership gained clearer analysis alongside the manual Excel work, and teams had a more direct way to answer recurring questions."
+        ],
+        [
+          "Made the data understandable to other teams",
+          "Documented the tracked events, cohort conventions, and available data. That guidance helped teams use the analysis and reduced their reliance on developer-led extraction for routine decisions."
+        ]
+      ],
+      "strengths": [
+        "Product analytics",
+        "Event instrumentation",
+        "SQL dashboards",
+        "Internal product discovery",
+        "Team enablement"
       ]
     }
   ]

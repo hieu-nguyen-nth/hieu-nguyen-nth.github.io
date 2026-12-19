@@ -12,7 +12,7 @@ def narrative(st):
 
 # The journey presents each achievement once, linked straight to its full story.
 company_notes={
- 'Cake by VPBank': {'role':'Senior Technical Product Manager (L5)', 'stories':[
+ 'Cake by VPBank': {'role':'Senior Technical Product Manager', 'stories':[
   ('cake-ai','Drove AI banking roadmaps and transfer parsing; AI workflows cut PM preparation effort ~50%.'),
   ('cake-investment','Launched investment products contributing an estimated $100K in annual revenue.'),
   ('cake-risk','Built configurable risk controls, cutting deployment from days to ~1 hour.'),

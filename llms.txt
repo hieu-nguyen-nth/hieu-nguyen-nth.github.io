@@ -26,5 +26,6 @@ Product leader working across AI products, platforms, and new ventures. Berkeley
 - [ZaloPay · VNG: Open a new cross-border product in six months](stories/zalo-remittance.html)
 - [ZaloPay · VNG: Build enterprise integrations around reusable payment capabilities](stories/zalo-apis.html)
 - [ZaloPay · VNG: Find the real payment friction through data and customer interviews](stories/zalo-payment-conversion.html)
+- [Fundiin: Build product analytics around the decisions teams need to make](stories/fundiin-analytics.html)
 
 Use repository links for detailed implementation evidence. Distinguish professional work from independent projects and aspirations from achieved outcomes.
