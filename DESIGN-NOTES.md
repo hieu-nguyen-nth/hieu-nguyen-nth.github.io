@@ -25,3 +25,10 @@ Run `python3 scripts/refresh-local-preview.py` to regenerate the source pages an
 Publication uses a feature-branch pull request into `main`, which GitHub Pages serves directly. The user approved production publication after the layout review.
 
 Final layout review: split the resume introduction into two short semantic lines, added balanced heading/short-copy wrapping, reduced narrow-screen project title sizes, and prevented isolated mobile navigation items. All 16 pages were checked at desktop, tablet, and mobile widths, along with the resume reader and Human/Machine profile-copy flow.
+
+
+## Follow-up polish and analytics story
+
+Timeline labels share centered, equally spaced stops. Homepage result text uses regular weight, with only the section hierarchy emphasized. Short time phrases stay together, the travel summary is shorter, and Cake’s public role omits the internal L5 grade. The interests section places its text beside three equal SVG boxes with consistent gaps, rather than spanning the entire content width. Contact copy describes the combination of customer research, technical product design, partner integration, and launching products.
+
+The Fundiin self-service analytics bullet now has its own resume-reader narrative and full page. The original 40% bullet is unchanged. Its narrative uses the user's supplied context: goals before collection, ad hoc operational logging, event/cohort conventions, engineering implementation, SQL dashboards, manual Excel analysis, developer-dependent access, and team guidance. No BI vendor, new measurement window, or experiment is introduced. The homepage remains an 11-result overview; the resume contains 12 expandable career stories.

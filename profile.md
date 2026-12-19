@@ -10,7 +10,7 @@ I work across AI products, platforms, and new ventures. My experience connects c
 
 ### Cake by VPBank
 
-Senior Technical Product Manager (L5) | 2025–2026
+Senior Technical Product Manager | 2025–2026
 
 Led stock-trading and travel launches, including a travel mini-app that generated $45K in six months. Also shipped AI-assisted transfers and configurable risk capabilities.
 
@@ -251,6 +251,22 @@ Result: The work improved payment conversion by 20% through instrumentation fixe
 - Experimented after diagnosing the blockers: Led 10 A/B-tested changes across content, information hierarchy, CTA placement, button treatment, and flow simplification, contributing to the 20% conversion improvement.
 
 [Full decision story](stories/zalo-payment-conversion.html)
+
+### Fundiin — Build product analytics around the decisions teams need to make
+
+Challenge: Product tracking had grown through ad hoc logs and queries against the operational database. Leadership relied on manual Excel analysis, while other teams depended on developers to extract and interpret data.
+
+My contribution: I started with the questions Product and leadership needed to answer, then defined event-tracking conventions, cohort definitions, and dashboard requirements. I worked with Engineering on implementation and built self-serve SQL dashboards with guidance teams could use.
+
+Result: Standardized collection and self-serve SQL dashboards reduced product decision-making time by 40%. Product and leadership teams could track performance and prioritize improvements with shared definitions and less dependence on developer-led data extraction.
+
+- Started with the decisions: Worked from the goals and questions Product and leadership needed to answer before deciding what additional data to collect. This replaced an approach driven by whichever logs and database fields were already available.
+- Defined a tracking convention: Specified which events and properties should be recorded, what they were intended to measure, and how cohort definitions related to the analysis. The convention gave teams a shared basis for tracking and interpretation.
+- Connected the plan to implementation: Worked with Engineering to implement the tracking requirements and made the collection plan consistent with the questions the dashboards needed to answer. My role connected product goals, event design, and delivery.
+- Built self-serve SQL dashboards: Consolidated fragmented product data into dashboards for performance tracking and prioritization. Leadership gained clearer analysis alongside the manual Excel work, and teams had a more direct way to answer recurring questions.
+- Made the data understandable to other teams: Documented the tracked events, cohort conventions, and available data. That guidance helped teams use the analysis and reduced their reliance on developer-led extraction for routine decisions.
+
+[Full decision story](stories/fundiin-analytics.html)
 
 ## Interests
 
