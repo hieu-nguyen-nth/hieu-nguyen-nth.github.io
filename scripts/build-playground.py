@@ -1,11 +1,11 @@
-"""Build the open, work-led homepage; retain source evidence on the detail pages."""
+"""Build a quiet personal homepage while preserving the complete career evidence."""
 from pathlib import Path
 import html,json,re,hashlib
-R=Path(__file__).resolve().parents[1]; E=html.escape
-p=json.loads((R/'content/profile.json').read_text()); profile=(R/'profile.md').read_text()
+R=Path(__file__).resolve().parents[1];E=html.escape
+p=json.loads((R/'content/profile.json').read_text());profile=(R/'profile.md').read_text()
 def link(url,text,cls=''):
  return f'<a class="{cls}" href="{E(url)}">{E(text)}</a>'
-# Public story evidence is kept in context. Production AI and personal builds are separate.
+def version(path):return hashlib.sha256((R/path).read_bytes()).hexdigest()[:10]
 companies=[
  ('Cake by VPBank','cake','Senior Technical Product Manager','2025–2026',[
  ('cake-ai','AI banking','Led LLM roadmaps and enabled <strong>10+ PMs</strong> to use AI workflows; PM preparation effort <strong>~50% lower</strong>.'),
@@ -21,42 +21,61 @@ companies=[
  ('zalo-apis','Enterprise payments','Led Google, ByteDance, Grab, and Lazada integrations; portfolio results: <strong>+50% ride-hailing transactions</strong>, <strong>+40% payout volume</strong>, <strong>100K users acquired</strong>.'),
  ('zalo-remittance','Remittance','Led a 20-person team to launch cross-border remittance in <strong>six months</strong>.'),
  ('zalo-payment-conversion','Conversion','Combined customer interviews, funnel analysis, and 10 A/B-tested experiments to improve payment conversion <strong>20%</strong>.')])]
+
+snapshots={
+ 'cake-ai':('AI banking & PM tools','10+ PMs enabled; ~50% less preparation effort'),
+ 'cake-investment':('Investment launch','estimated $100K annual revenue'),
+ 'cake-travel':('Travel mini-app','$45K revenue in six months'),
+ 'cake-risk':('Risk controls','deploy changes in about one hour'),
+ 'fundiin-lenders':('Multi-lender platform','$2M to $20M monthly funding capacity'),
+ 'fundiin-qr':('QR Pay-Later','20K first-month users; 50% loan volume in eight months'),
+ 'fundiin-core':('Core redesign','4× volume and 30% lower operating costs'),
+ 'fundiin-ml-risk':('ML risk screening','manual-review workload cut 50%'),
+ 'fundiin-analytics':('Self-serve analytics','product decision-making time cut 40%'),
+ 'zalo-apis':('Enterprise APIs','Google, ByteDance, Grab & Lazada'),
+ 'zalo-remittance':('Cross-border remittance','launched in six months'),
+ 'zalo-payment-conversion':('Payment conversion','+20% through research and experiments')}
 career=''
-def result_copy(copy):
- copy=re.sub(r'</?strong>', '', copy)
- for phrase in ['six months','eight months','one hour','5+ lenders']:
-  copy=copy.replace(phrase,'<span class="keep-together">'+phrase+'</span>')
- return copy
-for name,logo,role,period,stories in companies:
- rows=''.join(f'<li id="{sid}"><a class="work-result-link" href="stories/{sid}.html" aria-label="{E(topic)} at {E(name)}: full story"><span class="work-topic">{E(topic)}</span><span class="work-result">{result_copy(copy)}</span></a></li>' for sid,topic,copy in stories)
- career+=f'<article class="employer" id="company-{logo}"><header class="employer-header"><span class="employer-mark"><img src="assets/organizations/{logo}.png" width="30" height="30" alt=""></span><div><h3>{E(name)}</h3><p>{E(role)}</p><span class="employer-date">{E(period)}</span></div></header><ul class="open-stories">{rows}</ul></article>'
-projects=''
+for name,logo,role,period,items in companies:
+ stories=[sid for sid,_,_ in items]
+ if logo=='fundiin':stories.append('fundiin-analytics')
+ rows=''
+ for sid in stories:
+  title,result=snapshots[sid]
+  rows+=f'<li id="{sid}"><a href="stories/{sid}.html" aria-label="{E(title)} at {E(name)}: full story"><span class="work-link-title">{E(title)}</span><span class="work-link-result"> · {E(result)}</span></a></li>'
+ career+=f'<article class="work-note" id="company-{logo}"><header><img src="assets/organizations/{logo}.png" width="24" height="24" alt=""><h3>{E(name)}</h3><span class="work-date">{E(period)}</span></header><p class="work-role">{E(role)}</p><ul class="story-links">{rows}</ul></article>'
 project_copy={
- 'spotify-insight-pipeline':('Spotify Insight Pipeline','Product analytics','Classifies customer reviews and connects product priorities to source evidence. Saved analysis covers 244,582 reviews from a larger dataset.'),
- 'afield':('Afield','Research & listening','A personal research companion for scattered reading: choose sources, generate cited briefs, and listen on the commute. Live deployment is on the way.'),
- 'personal-recruiting-system':('Personal Recruiting System','Workflow design','Connects discovery, company research, and application preparation through reusable skills. Public reference implementation with a fictional case and human review.')}
-for slug in ['spotify-insight-pipeline','afield','personal-recruiting-system']:
- x=next(x for x in p['projects'] if x['slug']==slug);title,category,copy=project_copy[slug]
- tags=' · '.join(E(t) for t in x['stack'])
- projects+=f'''<article class="project-entry"><a class="project-entry-image" href="{x['detail_page']}" aria-label="View {E(title)} project"><img src="{x['image']}" alt="{E(title+' — '+x['image_note'])}" loading="lazy" width="640" height="380"></a><div class="project-entry-copy"><p class="project-kind">{E(category)}</p><h3>{link(x['detail_page'],title)}</h3><p>{E(copy)}</p><p class="project-tools">{tags}</p><div class="project-entry-links">{link(x['detail_page'],'Details')}{link(x['repo'],'Code')}{link(x['demo'],'Dashboard') if x.get('demo') else ''}</div></div></article>'''
-schools=''
+ 'afield':('Afield','A research companion for the reading I keep saving. Choose sources, create a cited brief, then read or listen.','Personal proof of concept · live deployment on the way'),
+ 'spotify-insight-pipeline':('Spotify Insight Pipeline','From customer reviews to product priorities, with source evidence you can inspect.','244,582 classified reviews · completed subset of a larger dataset'),
+ 'personal-recruiting-system':('Personal Recruiting System','Connects job discovery, company research, and application preparation through reusable skills.','Public reference implementation · fictional demonstration')}
+projects=''
+for slug in ['afield','spotify-insight-pipeline','personal-recruiting-system']:
+ x=next(x for x in p['projects'] if x['slug']==slug);title,copy,note=project_copy[slug]
+ tools=' · '.join(E(t) for t in x['stack'])
+ projects+=f'''<article class="personal-project"><div class="project-writing"><h3>{link(x["detail_page"],title)}</h3><p>{E(copy)}</p><p class="project-note">{E(note)}</p><p class="project-stack">{tools}</p><div class="project-links">{link(x["detail_page"],"Read the project")}{link(x["repo"],"Code")}{link(x["demo"],"Dashboard") if x.get("demo") else ""}</div></div><a class="project-snapshot" href="{x["detail_page"]}" aria-label="View {E(title)} project"><img src="{x["image"]}" alt="{E(title+' — '+x['image_note'])}" loading="lazy" width="640" height="380"></a></article>'''
+education=''
 for i,x in enumerate(p['education']):
- schools+=f'<article class="education-note"><img src="assets/organizations/{"berkeley" if i==0 else "neu"}.png" width="28" height="28" alt=""><div><h3>{"Berkeley Haas" if i==0 else "National Economics University"}</h3><p class="education-meta">{E(x["degree"])} · {E(x["graduation"])}</p><p>{E(x["focus"])}</p></div></article>'
-page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hieu Nguyen — Product manager</title><meta name="description" content="Hieu Nguyen: AI banking, scalable platforms, and new products. The decisions, actions, and results from Cake, Fundiin, and ZaloPay, plus independent projects."><meta name="theme-color" content="#e9b824"><link rel="icon" href="assets/favicon.svg"><link rel="alternate" type="text/markdown" href="profile.md" title="Text profile"><link rel="stylesheet" href="styles/playground.css"><link rel="stylesheet" href="styles/editorial.css"><script src="scripts/main.js" defer></script></head><body class="editorial-home"><a class="skip-link" href="#main">Skip to content</a><div class="portfolio-shell"><aside class="profile-rail" id="top" aria-label="About Hieu"><div class="rail-identity"><span class="identity-monogram" aria-hidden="true">hn<span>•</span></span><h1>Hieu<br> Nguyen.</h1><p class="rail-role">Product manager</p><p class="rail-location">Berkeley, California<br>Berkeley Haas MBA ’28</p></div><nav class="rail-nav" aria-label="Main navigation"><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="resume/">Interactive resume</a></nav><div class="rail-bottom"><div class="rail-socials">{link(p['links']['linkedin'],'LinkedIn')}{link(p['links']['github'],'GitHub')}{link(p['links']['blog'],'Substack')}</div><div class="view-toggle" aria-label="Profile format" hidden><button id="human-button" type="button" aria-pressed="true">Human</button><button id="machine-button" type="button" aria-pressed="false">Machine</button></div></div></aside><main id="main"><div id="human-view"><section id="profile" class="profile-introduction"><p class="section-label">Profile</p><h2>AI products, platforms,<br>and new ventures.</h2><div class="profile-paragraphs"><p>I’ve taken products from customer research through launch, while building the infrastructure behind them: AI banking at Cake, lending platforms at Fundiin, and enterprise payments at ZaloPay. My work also includes new investment and travel businesses.</p><p>I’m pursuing an MBA at Berkeley Haas and building independent tools for research, product analytics, and recruiting workflows.</p></div><div class="career-map" aria-label="Career timeline"><span><img src="assets/organizations/zalopay.png" width="23" height="23" alt=""><b>ZaloPay</b><small>2021–2023</small></span><i aria-hidden="true"></i><span><img src="assets/organizations/fundiin.png" width="23" height="23" alt=""><b>Fundiin</b><small>2023–2025</small></span><i aria-hidden="true"></i><span><img src="assets/organizations/cake.png" width="23" height="23" alt=""><b>Cake</b><small>2025–2026</small></span><i aria-hidden="true"></i><span><img src="assets/organizations/berkeley.png" width="23" height="23" alt=""><b>Berkeley Haas</b><small>MBA ’28</small></span></div></section><section id="experience" class="experience-ledger"><header class="editorial-section-header"><h2>Experience</h2>{link('resume/','Interactive resume')}</header>{career}</section><section class="education-ledger" aria-labelledby="education-heading"><header class="editorial-section-header"><h2 id="education-heading">Education</h2></header><div class="education-notes">{schools}</div></section><section id="work" class="project-ledger"><header class="editorial-section-header"><h2>Independent projects</h2></header><div class="compact-projects">{projects}</div></section><section id="beyond" class="personal-note"><div class="personal-copy"><h2>Outside work</h2><p>Street photography, contemporary art, <span class="keep-together">indie music and hiking.</span></p></div><div class="personal-drawing" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="13" width="38" height="28" rx="2"/><path d="M13 13V7h15v6"/><circle cx="24" cy="27" r="9"/></svg><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="5"/><path d="M13 14a15 15 0 0 1 22 0M10 18a18 18 0 0 1 28 0"/></svg><svg viewBox="0 0 48 48"><path d="m3 40 15-29 14 23 5-9 8 15zM13 21l5 4 5-5"/></svg></div></section><section id="contact" class="contact-note"><h2>Connect</h2><p>I’ve launched investment and travel products, expanded funding capacity 10×, and helped product teams use AI. I’m exploring AI product and platform roles that need that combination of customer insight, technical depth, and commercial delivery.</p><div>{link(p['links']['linkedin'],'LinkedIn')}{link(p['links']['blog'],'Substack')}{link(p['links']['github'],'GitHub')}</div></section></div><section id="machine-view" class="machine-view" hidden><h2>Hieu Nguyen — text profile</h2><div class="machine-actions"><button class="button primary" id="copy-profile" type="button">Copy profile</button><a class="text-link" href="profile.md" download>Download Markdown</a><a class="text-link" href="content/profile.json">View JSON</a></div><p id="copy-status" role="status" class="copy-status" aria-live="polite"></p><pre id="profile-text" tabindex="0">{E(profile)}</pre></section><footer class="editorial-footer"><span>Hieu Nguyen</span><a href="llms.txt">llms.txt</a></footer></main></div></body></html>'''
+ education+=f'<article class="school-note"><h3>{"Berkeley Haas" if i==0 else "National Economics University"}</h3><p class="school-meta">{E(x["degree"])} · {E(x["graduation"])}</p><p>{E(x["focus"])}</p></article>'
+theme_button='<button type="button" class="theme-toggle" data-theme-toggle hidden aria-label="Switch to light theme"><span aria-hidden="true" class="theme-symbol">☀</span><span data-theme-label>Light</span></button>'
+style_version=version('styles/human.css');theme_version=version('scripts/theme.js')
+page=f'''<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hieu Nguyen — Product manager</title><meta name="description" content="I’m Hieu, a product manager and Berkeley Haas MBA student. My work spans AI banking, lending platforms, payments, and new investment and travel products."><meta name="theme-color" content="#1b1a18"><link rel="icon" href="assets/favicon.svg"><link rel="alternate" type="text/markdown" href="profile.md" title="Text profile"><script src="scripts/theme.js?v={theme_version}"></script><link rel="stylesheet" href="styles/human.css?v={style_version}"><script src="scripts/main.js" defer></script></head><body class="personal-home"><a class="skip-link" href="#main">Skip to content</a><header class="personal-header" id="top"><a class="personal-name" href="#top">Hieu Nguyen</a><nav aria-label="Main navigation"><a href="#experience">Work</a><a href="#work">Projects</a><a href="resume/">Resume</a><a href="#contact">Contact</a></nav>{theme_button}</header><div class="profile-tools"><span>Berkeley, California</span><div class="view-toggle" aria-label="Profile format" hidden><button id="human-button" type="button" aria-pressed="true">Human</button><button id="machine-button" type="button" aria-pressed="false">Machine</button></div></div><main id="main" class="personal-main"><div id="human-view"><section class="hello" id="profile" aria-labelledby="hello-heading"><h1 id="hello-heading">Hi, I’m Hieu.</h1><p class="hello-role">Product manager · Berkeley Haas MBA ’28</p><p>I’m at Berkeley Haas for my MBA. Before that, I worked on AI banking at Cake, lending platforms at Fundiin, and payments at ZaloPay, alongside new investment and travel launches.</p><p>At Fundiin, growth was running into a funding limit. I led the platform that connected more lenders and expanded monthly funding capacity from $2M to $20M.</p><p>These days I also build my own tools. Afield started with reading scattered across newsletters, blogs, and email—and a 45-minute trip across the Bay when I could listen instead.</p><div class="hello-links">{link(p['links']['linkedin'],'LinkedIn')}{link(p['links']['github'],'GitHub')}{link(p['links']['blog'],'Substack')}</div></section><section class="personal-section" id="experience"><div class="section-line"><h2>Work</h2>{link('resume/','Full resume')}</div>{career}</section><section class="personal-section" id="work"><h2>Things I’m building</h2>{projects}</section><section class="personal-section" id="education"><h2>Education</h2>{education}</section><section class="personal-section outside-note" id="beyond"><h2>Outside work</h2><p>I’m into street photography, contemporary art, indie music, and hiking.</p></section><section class="personal-section contact-writing" id="contact"><h2>Let’s talk</h2><p>I’m exploring AI product and platform roles. If the work here overlaps with something you’re building, I’d be glad to compare notes.</p><div class="hello-links">{link(p['links']['linkedin'],'Say hello on LinkedIn')}{link(p['links']['github'],'GitHub')}{link(p['links']['blog'],'Substack')}</div></section></div><section id="machine-view" class="machine-view" hidden><h1>Hieu Nguyen</h1><p class="machine-intro">The same background, as plain text.</p><div class="machine-actions"><button type="button" class="button primary" id="copy-profile">Copy profile</button><a href="profile.md" download>Download Markdown</a><a href="content/profile.json">JSON</a><a href="llms.txt">llms.txt</a></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p><pre id="profile-text" tabindex="0">{E(profile)}</pre></section></main><footer class="personal-footer"><span>Hieu Nguyen · Berkeley, California</span><a href="llms.txt">llms.txt</a></footer></body></html>'''
 (R/'index.html').write_text(page)
-# Details retain their evidence and interactions, with the same visual language.
+# Shared reading style extends to the complete case studies and interactive resume.
 for f in [*list((R/'projects').glob('*.html')),*list((R/'stories').glob('*.html')),R/'resume/index.html']:
- s=f.read_text();s=re.sub(r'<link rel="stylesheet" href="../styles/playground.css[^\"]*">','',s)
- s=s.replace('</head>','<link rel="stylesheet" href="../styles/playground.css"></head>')
- s=s.replace('Each blue marker opens the story behind a result.','Choose a result to read the story behind it.')
- # Directional glyphs are unnecessary in the navigation; keep actual narrative punctuation.
+ s=f.read_text()
+ s=re.sub(r'<link rel="stylesheet" href="../styles/human.css[^"]*">','',s)
+ s=re.sub(r'<script src="../scripts/theme.js[^"]*"></script>','',s)
+ s=s.replace('<html lang="en">','<html lang="en" data-theme="dark">')
+ s=s.replace('<meta name="theme-color" content="#f7f8fc">','<meta name="theme-color" content="#1b1a18">')
+ if 'name="theme-color"' not in s:s=s.replace('</head>','<meta name="theme-color" content="#1b1a18"></head>')
+ s=s.replace('</head>',f'<script src="../scripts/theme.js?v={theme_version}"></script><link rel="stylesheet" href="../styles/human.css?v={style_version}"></head>')
+ s=re.sub(r'<button[^>]*data-theme-toggle.*?</button>','',s,flags=re.S)
+ s=s.replace('</nav></header>',f'</nav>{theme_button}</header>',1)
+ s=re.sub(r'(<a class="wordmark"[^>]*>).*?(</a>)',lambda m:m[1]+'Hieu Nguyen'+m[2],s)
+ s=s.replace('Each blue marker opens the story behind a result.','Select a result to read the full story.')
  s=re.sub(r'(<a\b[^>]*>)(.*?)(</a>)',lambda m:m[1]+re.sub(r'[↗→←]','',m[2])+m[3],s,flags=re.S)
- s=s.replace('<span aria-hidden="true">↗</span>','').replace('<span aria-hidden="true">→</span>','').replace('<span class="reader-symbol" aria-hidden="true">↗</span>','<span class="reader-symbol" aria-hidden="true">✳</span>')
- s=s.replace('content="#f7f8fc"','content="#e9b824"')
+ s=s.replace('<span aria-hidden="true">↗</span>','').replace('<span aria-hidden="true">→</span>','')
+ for label in ['INTERACTIVE RESUME','INDEPENDENT PROJECT','CAREER STORY','SYSTEM FLOW','PRODUCT &amp; SYSTEM DECISIONS','THE PRODUCT LOGIC']:
+  s=s.replace(label,label.lower().capitalize())
  f.write_text(s)
-version=hashlib.sha256((R/'styles/playground.css').read_bytes()).hexdigest()[:10]
-for f in [R/'index.html',*list((R/'projects').glob('*.html')),*list((R/'stories').glob('*.html')),R/'resume/index.html']:
- s=f.read_text().replace('styles/playground.css"',f'styles/playground.css?v={version}"');f.write_text(s)
-print('Built open editorial homepage and unified detail-page theme (local only).')
-version=hashlib.sha256((R/'styles/editorial.css').read_bytes()).hexdigest()[:10]
-f=R/'index.html';f.write_text(f.read_text().replace('styles/editorial.css"',f'styles/editorial.css?v={version}"'))
+print('Built personal homepage, shared reading theme, and preserved full career stories.')

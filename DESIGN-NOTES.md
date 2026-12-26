@@ -1,34 +1,17 @@
-# Local homepage revision: visible work and a profile rail
+# Personal reading layout
 
-The homepage now uses a fixed turmeric profile rail and an open reading column. The personal introduction leads into a compact employer index for Cake, Fundiin, and ZaloPay. A narrow identity column anchors each employer; short rows show the work area and result. Each row links directly to its full story. Long action narratives stay on the story pages and interactive resume. The focus selector, decorative slogans, fake software-window controls, oversized section headlines, and repeated overview cards have been removed.
+The current draft follows [Gonza Vasquez](https://gonzavasquez.vercel.app/): a narrow centered column, a first-person introduction, understated navigation, compact work history, and small project entries. It replaces the previous fixed turmeric sidebar, timeline, and employer/result table. Warm graphite and cream reading themes use turmeric only as an accent. The theme preference persists across the homepage, resume, and full stories.
 
-## Reference review
+The opening uses specific personal context: the Fundiin funding constraint and the scattered reading and Bay commute behind Afield. No portrait, email address, new accomplishment, or decorative software interaction has been invented. The homepage shows all 12 career story links directly; none require nested disclosure. Projects use real previews and distinguish personal proofs of concept, saved analysis, and fictional reference material.
 
-- [MJ Kang](https://mj-kang.com/): persistent personal identity, clear document hierarchy, and Human/Machine formats. Adapted into the profile rail, direct navigation, and visible reading column.
-- [Anna Joung](https://annajoung.com/) and [resume](https://annajoung.com/resume/): specific contributions and outcomes. Our homepage keeps the career descriptions open rather than hiding them behind disclosures.
-- [Nikhil Devgan](https://www.nikhildevgan.com/): connected professional journey and real project imagery. A compact chronological map connects the employers and MBA; project previews remain separate from employment.
-- Earlier [Cypherpunk](https://www.typeui.sh/design-skills/cypherpunk), [Kinetic](https://www.typeui.sh/design-skills/kinetic), and [Neobrutalism](https://www.typeui.sh/design-skills/neobrutalism) references inform the turmeric accent and occasional mono label. The content structure takes priority over decorative controls.
+Earlier references remain useful: [Anna Joung](https://annajoung.com/resume/) informs the original-bullet-to-detailed-story interaction, [MJ Kang](https://mj-kang.com/) informs the Human/Machine profile formats, and [Nikhil Devgan](https://www.nikhildevgan.com/) informs the separation of professional experience and project evidence. TypeUI’s kinetic, cypherpunk, and neobrutalism references informed the earlier design exploration; the current draft prioritizes a small personal document over decorative controls.
 
-## Copy review
+## Content boundaries
 
-- Removed “Hands-on by choice,” “Curious by nature,” “Commercial by experience,” “Where I’ve built,” and other template slogans.
-- Cake supplies the professional AI example. Fundiin’s ML example states the Data Science ownership boundary. Afield is a separate research/listening project, not the evidence for professional AI work.
-- Career copy was checked against `content/story-details.json` and `content/profile.json`. It distinguishes shipped transfer parsing from voice prototypes, PM preparation effort from engineering throughput, estimated investment revenue from booked revenue, and rejection-case coverage from model precision.
-- Original resume bullets remain intact. Resume instructions and page footers use plain, descriptive language.
-- The homepage keeps all 11 career links in brief result rows, without tabs or expansions.
-- Projects use a bounded three-column shelf on large screens and thumbnail/text rows on narrower screens. Descriptions are shorter; the wider illustrated project essays have been removed.
+Original resume bullets remain intact. Cake is the professional AI example; voice prototypes remain distinct from shipped text/image parsing, and PM preparation effort remains distinct from engineering throughput. Investment revenue is qualified as estimated. Fundiin’s ML narrative preserves Data Science ownership. The analytics story preserves the original 40% decision-time claim and the user-provided context: goals before collection, event/cohort conventions, engineering implementation, SQL dashboards, manual Excel analysis, and developer-dependent access. No new BI vendor or measurement method has been added.
 
-## Local rebuild
+## Preview and review
 
-Run `python3 scripts/refresh-local-preview.py` to regenerate the source pages and refresh the copy served at `http://127.0.0.1:4173/`. The local preview runs independently through the `local.hieu.website-preview` launch job. Stop it with `launchctl remove local.hieu.website-preview` when finished.
+Run `python3 scripts/refresh-local-preview.py` to rebuild all 17 pages and refresh the copy served at `http://127.0.0.1:4173/`. The existing `local.hieu.website-preview` launch job serves that copy independently of this chat. The full static HTML is checked in because GitHub Pages serves the root of `main`. Publish through a reviewed feature-branch pull request; this design round remains a local/review draft until approved.
 
-Publication uses a feature-branch pull request into `main`, which GitHub Pages serves directly. The user approved production publication after the layout review.
-
-Final layout review: split the resume introduction into two short semantic lines, added balanced heading/short-copy wrapping, reduced narrow-screen project title sizes, and prevented isolated mobile navigation items. All 16 pages were checked at desktop, tablet, and mobile widths, along with the resume reader and Human/Machine profile-copy flow.
-
-
-## Follow-up polish and analytics story
-
-Timeline labels share centered, equally spaced stops. Homepage result text uses regular weight, with only the section hierarchy emphasized. Short time phrases stay together, the travel summary is shorter, and Cake’s public role omits the internal L5 grade. The interests section places its text beside three equal SVG boxes with consistent gaps, rather than spanning the entire content width. Contact copy describes the combination of customer research, technical product design, partner integration, and launching products.
-
-The Fundiin self-service analytics bullet now has its own resume-reader narrative and full page. The original 40% bullet is unchanged. Its narrative uses the user's supplied context: goals before collection, ad hoc operational logging, event/cohort conventions, engineering implementation, SQL dashboards, manual Excel analysis, developer-dependent access, and team guidance. No BI vendor, new measurement window, or experiment is introduced. The homepage remains an 11-result overview; the resume contains 12 expandable career stories.
+Browser checks covered desktop work/project entries, all 12 resume story selections, mobile inline stories, tablet project rendering, light/dark persistence across navigation and reload, and the profile copy interaction. No console errors or horizontal overflow were observed in those checks. Local structural checks cover every page’s assets, internal links, IDs, original bullets, and deterministic rebuild output.
