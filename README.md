@@ -17,11 +17,11 @@ This rebuilds the website from the public JSON sources and updates `/tmp/hieu-we
 ## Content and build
 
 - `content/profile.json`: public profile, roles, education, and projects.
-- `content/story-details.json`: original resume bullets, context, actions, decisions, and outcomes.
+- `content/story-details.json`: latest user-supplied resume bullets, context, actions, decisions, and outcomes.
 - `content/project-details.json`: project implementation, system flows, and limitations.
 - `scripts/build-detail-pages.py`: builds project and story pages, then the resume and homepage.
 - `scripts/build-playground.py`: builds the personal homepage and applies the shared reading theme to the resume and detail pages.
 - `styles/human.css`: homepage layout and final shared reading styles; legacy detail styles remain underneath.
 - `scripts/theme.js`: light/dark preference, remembered locally across pages. Dark is the default; the control stays hidden without JavaScript.
 
-Keep achieved outcomes distinct from estimates and prototypes. Preserve original resume bullets, source qualifications, and professional/personal project boundaries. Use “resume” consistently. The homepage should communicate the work without requiring a click; full stories provide additional depth.
+Keep achieved outcomes distinct from estimates and prototypes. Preserve latest user-supplied resume bullets, source qualifications, and professional/personal project boundaries. Use “resume” consistently. The homepage shows 15 short achievement links; the resume preserves all 15 current supplied bullets and opens the corresponding narratives. Full stories provide additional depth.

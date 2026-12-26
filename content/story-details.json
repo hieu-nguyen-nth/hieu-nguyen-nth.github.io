@@ -1,436 +1,395 @@
 {
   "cake-ai": {
-    "framing": "Turn an AI-first banking strategy into useful customer products and a faster product operating model.",
-    "context": "Cake wanted AI to improve operating performance and make its AI-first banking proposition tangible. I split that direction into two tracks: customer-facing banking capabilities and internal PM productivity. Chat-based commerce exposed an everyday customer problem, while our lean product team spent hours turning requirements into prototypes, documentation, and tickets.",
-    "choice": "I prioritized AI use cases by frequency, effort saved, the consequence of a wrong answer, and whether banking services could validate the result. Text/image transfer drafting could solve a defined task while retaining customer authorization. Voice banking needed a longer research/prototype roadmap. Internally, I chose reusable workflows grounded in the PM’s product context rather than treating AI output as finished requirements.",
-    "delivery": "Alongside the customer experience, I created AI-assisted PM workflows for prototypes, PRDs, and engineering tickets. The PM supplied the problem, scope, and product context, while the tools accelerated preparation. More than ten PMs were trained in the approach.",
-    "lesson": "My contribution was both product and organizational: decide where AI creates useful leverage, define its boundaries, and equip the team to use it. The roughly 50% improvement describes PM preparation effort across AI-assisted tasks, not an independently measured increase in engineering throughput.",
-    "flow": [
-      "Message or image",
-      "AI extracts payment details",
-      "Structured transfer draft",
-      "Customer reviews & authorizes"
+    "bullet": "Developed Cake’s first customer facing AI feature roadmap; performed competitor benchmarking to identify & prioritize 3 features to simplify user experience; partnered with Data Science to prototype; roadmap approved by leadership.",
+    "framing": "Use competitive research and prototypes to turn an AI ambition into three product priorities.",
+    "context": "Cake needed a concrete direction for customer-facing AI: which banking tasks to simplify, which ideas to prototype, and what to prioritize before committing to delivery.",
+    "choice": "I used competitor benchmarking to identify and prioritize three features around simpler customer journeys. I worked with Data Science to make the concepts tangible through prototypes and brought the roadmap to leadership for approval.",
+    "delivery": "Compared competitor approaches to customer-facing AI and used that work to identify opportunities to simplify banking tasks. Turned the opportunity set into a focused roadmap, connecting the proposed features to the customer experience they should improve. Partnered with Data Science to explore the proposed capabilities and support the leadership review with prototypes.",
+    "actions": [
+      [
+        "Benchmarked the opportunity",
+        "Compared competitor approaches to customer-facing AI and used that work to identify opportunities to simplify banking tasks."
+      ],
+      [
+        "Prioritized three features",
+        "Turned the opportunity set into a focused roadmap, connecting the proposed features to the customer experience they should improve."
+      ],
+      [
+        "Prototyped with Data Science",
+        "Partnered with Data Science to explore the proposed capabilities and support the leadership review with prototypes."
+      ]
     ],
-    "bullet": "Advanced Cake’s AI-first banking by driving LLM voice/text banking roadmaps, launching AI transfer parsing with ~80% accurate prefilling, and upskilling 10+ PMs in AI prototyping and automation to accelerate delivery by 50%.",
+    "outcome": "Leadership approved the roadmap for three customer-facing AI features, supported by competitor benchmarking and prototypes developed with Data Science.",
+    "lesson": "The key contribution was turning a broad AI ambition into a prioritized product direction that leadership and Data Science could act on.",
+    "flow": [
+      "Competitor benchmarking",
+      "Three feature priorities",
+      "Data Science prototypes",
+      "Leadership-approved roadmap"
+    ],
     "skills": [
       "AI product strategy",
-      "Human-in-the-loop design",
-      "Product enablement"
+      "Competitive analysis",
+      "Roadmap prioritization"
     ],
-    "actions": [
-      [
-        "Translated strategy into two roadmaps",
-        "Defined a customer-product track for transfer assistance and voice-banking exploration, alongside an internal track for prototypes, PRDs, tickets, and product coordination. Kept production capabilities distinct from research."
-      ],
-      [
-        "Started from an everyday behavior",
-        "Customers receive payment details in chats and screenshots. I framed the product around removing re-entry, rather than adding an open-ended banking chatbot."
-      ],
-      [
-        "Drew the AI boundary",
-        "Separated input interpretation and transaction drafting from banking validation and customer authorization. Voice banking stayed on a research/prototype track."
-      ],
-      [
-        "Made prototypes reviewable",
-        "Supplied flows, component rules, typography, and interaction logic to AI-assisted prototyping; brought working drafts to engineers for refinement."
-      ],
-      [
-        "Scaled the method across the team",
-        "Created PRD and ticket workflows using PM-supplied context, including Jira publishing through MCP. Trained 10+ PMs; prototypes that took hours could be prepared in roughly 30 minutes."
-      ]
-    ]
+    "highlight": "3 features"
   },
   "cake-risk": {
-    "framing": "Make policy change a product capability that Risk can operate.",
-    "context": "Risk controls were spread across product teams. Changing a policy meant coordinating engineering work and release schedules, even when the team needed to respond quickly to a new fraud pattern. Risk Operations was the internal customer whose workflow needed redesign.",
-    "choice": "I reframed the problem around a configurable control plane: common data models and rule workflows that Risk could operate across products. The initial scope prioritized rule and policy management; broader investigation tooling could follow.",
-    "delivery": "I reviewed the existing engines, interviewed Risk, prototyped the admin experience, and aligned backend, mobile, web, card, and operations teams. The work connected the policy model to the way teams would actually configure and deploy a control.",
-    "lesson": "An internal platform changes operating leverage when it gives the right team a usable capability, with clear ownership across the system.",
-    "flow": [
-      "Risk policy",
-      "Configurable rules",
-      "Shared decision engine",
-      "Controls across products"
-    ],
-    "bullet": "Cut fraud-control deployment time from days to ~1 hour by designing a real-time risk engine with Risk team, translating operational workflows and data models into configurable tools protecting 700K+ monthly active users.",
-    "skills": [
-      "Internal-customer discovery",
-      "Workflow design",
-      "Cross-team platform delivery"
-    ],
+    "bullet": "Cut fraud-control deployment time from days to hours by designing a real-time risk engine with Risk across all product lines, translating operational workflows & data models into configurable tools serving 1M monthly active users (MAUs).",
+    "framing": "Translate Risk’s policies and data needs into controls the team can configure across product lines.",
+    "context": "Risk controls were spread across product teams. A policy change depended on engineering work and release schedules, making it difficult for Risk to respond quickly across product lines.",
+    "choice": "I designed a real-time risk engine with the Risk team, translating operational workflows and data models into configurable controls they could operate across products.",
+    "delivery": "Reviewed existing engines and Risk workflows to identify where policy changes became engineering requests and release dependencies. Translated policy logic and required data into tools for configuring rules, rather than treating every change as a separate product release. Prototyped the admin experience and coordinated backend, mobile, web, card, and operations teams around the shared engine.",
     "actions": [
       [
-        "Interviewed the internal customer",
-        "Reviewed existing engines and Risk workflows to see where policy changes became engineering requests and release dependencies."
+        "Mapped the operating workflow",
+        "Reviewed existing engines and Risk workflows to identify where policy changes became engineering requests and release dependencies."
       ],
       [
-        "Changed ownership of the bottleneck",
-        "Translated policies and data variables into configurable rules, so Risk could operate controls rather than queue every change with a product team."
+        "Made policies configurable",
+        "Translated policy logic and required data into tools for configuring rules, rather than treating every change as a separate product release."
       ],
       [
-        "Prototyped the control plane",
-        "Built an admin prototype and aligned backend, mobile, web portal, card, Risk, and customer-service teams on the operating workflow."
-      ],
-      [
-        "Protected the first release",
-        "Prioritized rule and policy management. Kept investigation tooling and broader event aggregation on a follow-on path instead of delaying the core capability."
+        "Aligned delivery across products",
+        "Prototyped the admin experience and coordinated backend, mobile, web, card, and operations teams around the shared engine."
       ]
-    ]
+    ],
+    "outcome": "Fraud-control deployment fell from days to hours. The configurable tools served product lines with 1M monthly active users.",
+    "lesson": "The platform gave Risk more direct control over its work while establishing shared workflows and data models across product teams.",
+    "flow": [
+      "Risk workflows & data",
+      "Configurable rules",
+      "Real-time risk engine",
+      "Controls across product lines"
+    ],
+    "skills": [
+      "Workflow design",
+      "Internal product discovery",
+      "Platform delivery"
+    ],
+    "highlight": "days to hours"
   },
   "fundiin-qr": {
-    "framing": "Validate a new borrowing behavior before rebuilding for scale.",
-    "context": "Fundiin’s merchant-based installment product limited where customers could use credit. QR payments were already familiar to customers and offered a route into more everyday payment situations. The question was whether credit could fit that existing behavior.",
-    "choice": "I chose an MVP that reused the existing lending system. It accepted constraints in flexibility to test customer demand before committing to a larger overhaul. Discovery combined payment behavior, market and competitor research, and customer research, while eligibility and risk remained part of the launch design.",
-    "delivery": "I owned the business case, vision, roadmap, and cross-functional delivery. I also coached junior product colleagues through research, product artifacts, and developer coordination while staying accountable for executive and risk decisions. The experience centered on scanning, understanding the eligible offer and terms, and confirming payment.",
-    "lesson": "A 0-to-1 launch should test the behavior that matters. Early adoption can then justify investment in the platform needed to support it.",
-    "flow": [
-      "Familiar QR payment",
-      "Eligible credit offer",
-      "Clear terms & confirmation",
-      "Usage informs the next investment"
+    "bullet": "Identified an untapped credit opportunity among existing low-risk borrowers and launched a 0-to-1 QR Pay-Later product on national payment rails, tripling MAUs and capturing 50% of company loan volume within eight months.",
+    "framing": "Connect an underserved credit need to a payment behavior customers already know.",
+    "context": "Existing low-risk borrowers had credit needs beyond the use cases Fundiin already served. The opportunity was to offer a useful new way to use credit without asking customers to adopt an unfamiliar payment behavior.",
+    "choice": "I identified the underserved borrower opportunity and launched QR Pay-Later on national payment rails. Familiar QR payments provided the interaction model for a new credit product.",
+    "delivery": "Used customer discovery to understand an untapped use case among existing low-risk borrowers and frame the product opportunity. Connected the lending experience to QR payments on national rails, defining how customers would access and use the credit product. Led product vision, roadmap, and cross-functional delivery to bring a new credit behavior into use.",
+    "actions": [
+      [
+        "Identified the borrower opportunity",
+        "Used customer discovery to understand an untapped use case among existing low-risk borrowers and frame the product opportunity."
+      ],
+      [
+        "Designed around familiar payment rails",
+        "Connected the lending experience to QR payments on national rails, defining how customers would access and use the credit product."
+      ],
+      [
+        "Owned the path from discovery to launch",
+        "Led product vision, roadmap, and cross-functional delivery to bring a new credit behavior into use."
+      ]
     ],
-    "bullet": "Launched a 0-to-1 QR Pay-Later product that attracted 20K users in month one and reached 50% of company loan volume within eight months, owning customer discovery, product vision, roadmap, and cross-functional delivery.",
+    "outcome": "The product tripled monthly active users and reached 50% of company loan volume within eight months.",
+    "lesson": "The growth came from connecting a specific borrower need to an established payment behavior, with product and infrastructure designed together.",
+    "flow": [
+      "Existing low-risk borrowers",
+      "Untapped credit need",
+      "QR Pay-Later on national rails",
+      "Adoption & loan-volume growth"
+    ],
     "skills": [
       "Customer discovery",
-      "0-to-1 product leadership",
-      "MVP sequencing"
+      "0-to-1 product development",
+      "Payment rails"
     ],
-    "actions": [
-      [
-        "Identified the distribution constraint",
-        "Merchant-by-merchant installment acceptance limited everyday use. I combined QR payment behavior, competitor research, and customer discovery to test a broader credit interaction."
-      ],
-      [
-        "Tested the behavior before rebuilding",
-        "Chose an MVP on the existing lending core, accepting flexibility limits to learn whether customers would understand and use QR-based credit."
-      ],
-      [
-        "Connected experience and risk",
-        "Defined scanning, eligible offers, clear terms, and confirmation while working with leadership on risk appetite and launch decisions."
-      ],
-      [
-        "Gave junior colleagues real ownership",
-        "Coached research, the business case, product artifacts, and developer coordination while remaining accountable for direction and cross-functional delivery."
-      ]
-    ]
+    "highlight": "tripling MAUs"
   },
   "fundiin-lenders": {
-    "framing": "Build the lending infrastructure for a growing network of financial partners.",
-    "context": "Growth depended on access to lending capital. Limited funding and partner concentration meant that stronger customer demand alone could not expand the business. Each new institution also brought different product models, fund flows, APIs, and accounting needs.",
-    "choice": "I designed lender integration as a scalable platform capability. A common internal loan model and institution-specific adapters separated shared product behavior from partner differences. We launched with one lender while establishing the architecture for additional institutions.",
-    "delivery": "I led the business case, product design, partner integrations, and launch across product, engineering, finance, legal, risk, and leadership. Fund-flow and reconciliation work made the model operable. When engineering attrition threatened critical knowledge, I escalated a continuity plan so the team could finish delivery and transfer context.",
-    "lesson": "A scalable platform expands the business’s options: more capital partners, less dependence on one institution, and a common foundation for new lending products.",
-    "flow": [
-      "Common customer & loan model",
-      "Lender matching & orchestration",
-      "Institution-specific adapters",
-      "5+ connected lenders"
-    ],
-    "current_context": "The original launch outcome covered three financial institutions. Hieu’s subsequent update states that the platform now connects 5+ lenders; it does not establish a new funding-capacity figure or attribute every later integration to the original launch.",
-    "bullet": "Expanded monthly loan funding capacity 10x ($2M to $20M) by leading business case, product design, and launch of a scalable multi-lender platform with standardized loan models and integrations across 3 financial institutions.",
-    "skills": [
-      "Platform strategy",
-      "Financial domain modeling",
-      "Executive influence"
-    ],
+    "bullet": "Grew monthly loan funding capacity 10x ($2M to $20M) by leading business case, product design and launch of a scalable multi-lender platform with standardized loan models and integrations across 3 financial institutions.",
+    "framing": "Make funding expansion a platform capability, with common loan models across institutions.",
+    "context": "Fundiin’s growth was constrained by the capacity of its funding relationships. Adding institutions one at a time without a common loan model would make each integration and operating process harder to maintain.",
+    "choice": "I led the business case and product design for a multi-lender platform, standardizing loan models and integration capabilities while accounting for the requirements of different financial institutions.",
+    "delivery": "Connected the funding constraint to the capacity the business needed and the product capabilities required to support more institutions. Defined common loan models and integration requirements that could support multiple funding partners. Coordinated the product design and launch across three financial institutions, connecting commercial requirements with technical and operating workflows.",
     "actions": [
       [
-        "Located the real growth ceiling",
-        "Customer demand could not grow the business without capital. I studied lender structures and translated funding concentration into a platform business case."
+        "Built the business case",
+        "Connected the funding constraint to the capacity the business needed and the product capabilities required to support more institutions."
       ],
       [
-        "Defined common models and partner boundaries",
-        "Led product design around a shared internal loan model, matching and routing, and institution-specific adapters instead of rebuilding core flows for each lender."
+        "Standardized the lending model",
+        "Defined common loan models and integration requirements that could support multiple funding partners."
       ],
       [
-        "Worked through the money movement",
-        "Aligned banks, payment providers, Finance, Legal, Risk, and Engineering on disbursement, repayment, fees, accounting entries, and reconciliation."
-      ],
-      [
-        "Protected delivery when knowledge was leaving",
-        "Mapped critical components threatened by engineering attrition and escalated a continuity plan to the CEO and CTO. Retained enough domain knowledge to finish delivery and transfer context."
+        "Led integrations and launch",
+        "Coordinated the product design and launch across three financial institutions, connecting commercial requirements with technical and operating workflows."
       ]
-    ]
+    ],
+    "outcome": "Monthly loan funding capacity grew 10×, from $2M to $20M, through the platform and integrations across three financial institutions.",
+    "lesson": "The platform made funding expansion a product capability rather than a sequence of isolated lender integrations.",
+    "flow": [
+      "Funding constraint & business case",
+      "Standardized loan models",
+      "Three institution integrations",
+      "Expanded monthly capacity"
+    ],
+    "skills": [
+      "Business case development",
+      "Platform design",
+      "Financial partnerships"
+    ],
+    "highlight": "10x"
   },
   "fundiin-core": {
-    "framing": "Own what differentiates the business; integrate what does not.",
-    "context": "Separate app, web, and partner flows duplicated product rules and fragmented data. The inherited core had been built around a different lending behavior and was becoming a constraint on repeated borrowing, new channels, and new products.",
-    "choice": "I led a hybrid build-versus-buy approach. We built the differentiating lending logic and common product state, integrated standardized identity and payment services, and kept them behind normalized interfaces. We migrated in phases so the business could continue operating.",
-    "delivery": "The program spanned a 25-person cross-functional team. I clarified product models and boundaries with new engineering leadership, gave product colleagues ownership of component workstreams, and aligned Operations, Finance, and Accounting on migration and readiness. The target was reusable capabilities that more than one channel or product could use.",
-    "lesson": "A platform redesign is also an operating-model change. Architecture, ownership, migration, and reconciliation have to work together.",
-    "flow": [
-      "Shared product & loan model",
-      "Reusable lending services",
-      "Vendor gateways",
-      "Phased channel migration"
-    ],
-    "bullet": "Enabled 4x loan volume growth, reduced operating costs 30%, and halved product time-to-market by leading a 25-person team (Engineering, Accounting, BizDev, Ops) through a core-platform redesign and phased migration.",
-    "skills": [
-      "Build-versus-buy",
-      "Technical product leadership",
-      "Migration leadership"
-    ],
+    "bullet": "Drove an end-to-end core-infrastructure overhaul from requirements to migration & rollout, aligning stakeholders across 5 departments, scaling revenue volume 4x while reducing operating costs 30% and halving time-to-market.",
+    "framing": "Align five departments around the core redesign, migration, and rollout the business needs to grow.",
+    "context": "The lending core needed to support growth while existing operations continued. A redesign affected workflows and dependencies across five departments, making migration and rollout part of the product problem.",
+    "choice": "I led the overhaul from requirements through migration and rollout, aligning the departments around a shared operating model and sequencing the transition alongside the running business.",
+    "delivery": "Aligned Engineering, Accounting, Business Development, Operations, and other stakeholders around the workflows and requirements the core needed to support. Translated operating needs into the core platform scope and coordinated the dependencies across the affected teams. Carried ownership beyond requirements into the transition, making migration and rollout part of the delivery plan.",
     "actions": [
       [
-        "Reconstructed the inherited system",
-        "Worked through app, web, partner, and operational flows with the teams to identify duplicated rules, fragmented state, and constraints on repeated borrowing."
+        "Connected requirements across departments",
+        "Aligned Engineering, Accounting, Business Development, Operations, and other stakeholders around the workflows and requirements the core needed to support."
       ],
       [
-        "Chose a hybrid build-and-integrate approach",
-        "Kept differentiating lending logic in-house; integrated standardized identity and payment services behind common interfaces instead of building every component."
+        "Led the infrastructure redesign",
+        "Translated operating needs into the core platform scope and coordinated the dependencies across the affected teams."
       ],
       [
-        "Turned the target into owned workstreams",
-        "Aligned new engineering leadership, assigned component work to product colleagues, and resolved dependencies across the 25-person cross-functional group."
-      ],
-      [
-        "Made migration an operating decision",
-        "Sequenced the transition while aligning Operations, Finance, and Accounting on data and readiness. The business had to keep running as its foundation changed."
+        "Planned migration and rollout",
+        "Carried ownership beyond requirements into the transition, making migration and rollout part of the delivery plan."
       ]
-    ]
+    ],
+    "outcome": "The overhaul supported 4× revenue volume, reduced operating costs by 30%, and halved time-to-market.",
+    "lesson": "The platform result depended on changing how teams worked with the core, as well as changing the infrastructure itself.",
+    "flow": [
+      "Cross-department requirements",
+      "Core redesign",
+      "Migration & rollout",
+      "Volume, cost & delivery improvements"
+    ],
+    "skills": [
+      "Platform transformation",
+      "Stakeholder alignment",
+      "Migration planning"
+    ],
+    "highlight": "4x"
   },
   "zalo-remittance": {
-    "framing": "Build the domestic capability while partnering for international reach.",
-    "context": "ZaloPay had domestic wallet infrastructure but no international remittance product. Launching required more than an incoming transfer: partner onboarding, bank settlement, recipient payout, compliance, reconciliation, and support had to behave as one service.",
-    "choice": "We chose a partnership-led model for overseas origination and corridor reach, while building or extending the domestic wallet, bank connectivity, and operating capabilities. I helped connect the customer journey to the fund-flow and responsibility model.",
-    "delivery": "I led a 20-person cross-functional group and stepped into a program-coordination gap: one integrated plan, clear dependencies, resource needs, and senior sponsorship. Product, engineering, compliance, operations, and business teams needed shared decisions as well as a shared launch date.",
-    "lesson": "Cross-company product delivery depends on making ownership and failure handling clear, especially when no single team controls the full journey.",
-    "flow": [
-      "Overseas originating partner",
-      "Bank & compliance coordination",
-      "Domestic wallet capabilities",
-      "Recipient payout & reconciliation"
+    "bullet": "Spearheaded ZaloPay’s first cross-border remittance product in 6 months, leading 30+ Business, Legal, Finance, and Engineering members across partnerships, tech delivery, and GTM to open a new revenue stream in a $16B market.",
+    "framing": "Bring partnerships, legal and finance requirements, technical delivery, and GTM into one launch plan.",
+    "context": "ZaloPay had domestic wallet infrastructure but no cross-border remittance product. Entering a $16B market required partnerships, fund flows, legal and finance alignment, technology delivery, and go-to-market planning to function as one service.",
+    "choice": "I led a 30+ member group across Business, Legal, Finance, and Engineering. The product used partners for international reach while extending ZaloPay’s domestic wallet and payout capabilities.",
+    "delivery": "Connected overseas partner reach with domestic wallet, bank connectivity, recipient payout, and operating requirements. Coordinated Business, Legal, Finance, and Engineering across partnership decisions, dependencies, and technology delivery. Mapped compliance, settlement, reconciliation, recipient support, and launch readiness into one plan, carrying the product through go-to-market.",
+    "actions": [
+      [
+        "Defined the partner-led service",
+        "Connected overseas partner reach with domestic wallet, bank connectivity, recipient payout, and operating requirements."
+      ],
+      [
+        "Aligned a 30+ member team",
+        "Coordinated Business, Legal, Finance, and Engineering across partnership decisions, dependencies, and technology delivery."
+      ],
+      [
+        "Led delivery through GTM",
+        "Mapped compliance, settlement, reconciliation, recipient support, and launch readiness into one plan, carrying the product through go-to-market."
+      ]
     ],
-    "bullet": "Launched a cross-border remittance product in six months by leading a 20-person team across Engineering, Design, Compliance, Operations, and Marketing, opening a new revenue stream for ZaloPay in a $16B market.",
+    "outcome": "ZaloPay’s first cross-border remittance product launched in six months, opening a new revenue stream in a $16B market.",
+    "lesson": "The launch required shared ownership across the service, from the partnership and money movement to technology delivery and go-to-market.",
+    "flow": [
+      "Partnership & market model",
+      "Legal, finance & technical design",
+      "Cross-functional delivery",
+      "Six-month launch & GTM"
+    ],
     "skills": [
       "Market entry",
-      "Regulated execution",
-      "Influence without authority"
+      "Cross-functional leadership",
+      "Regulated product delivery"
     ],
-    "actions": [
-      [
-        "Chose the ecosystem boundary",
-        "Assessed partner reach and market opportunity. Used overseas partners for origination while extending ZaloPay’s domestic wallet, bank connectivity, and payout capabilities."
-      ],
-      [
-        "Mapped the complete service",
-        "Connected partner onboarding, fund flows, compliance, settlement, reconciliation, recipient payout, and support rather than treating launch as an API handoff."
-      ],
-      [
-        "Stepped into a coordination gap",
-        "Created one integrated plan when surrounding program ownership was stretched. Made dependencies, resource needs, and decisions requiring senior sponsorship explicit."
-      ],
-      [
-        "Aligned teams beyond my reporting line",
-        "Led delivery across engineering squads, design, legal, compliance, operations, finance, and business while keeping product and program responsibilities clear."
-      ]
-    ]
+    "highlight": "30+"
   },
   "zalo-apis": {
-    "framing": "Use enterprise launches to create repeatable product capabilities.",
-    "context": "Enterprise partners needed different payment behaviors: collecting money, paying it out, or reserving funds before final settlement. Treating every request as another one-off integration would limit reuse and multiply operating complexity.",
-    "choice": "I separated these use cases into appropriate product flows and API capabilities. Partner prioritization considered reach and economics alongside whether the requested work would create a reusable capability for future integrations.",
-    "delivery": "I led B2B product and API integrations across partners including Google, ByteDance, Grab, and Lazada. Delivery involved translating the partner’s business model into contracts, integration sequences, operational requirements, and a coordinated go-live plan.",
-    "lesson": "An API product includes the partner’s path to successful use: clear flows, documentation, testing, operational contacts, and launch readiness—not just an endpoint.",
-    "flow": [
-      "Enterprise business model",
-      "Payment capability & API contract",
-      "Partner integration & certification",
-      "Launch & operating feedback"
-    ],
-    "bullet": "Grew ride-hailing transactions 50%, payout volume 40%, and acquired 100K users by leading B2B product and API integrations with enterprise partners including Google, ByteDance, Grab, and Lazada.",
-    "skills": [
-      "B2B product discovery",
-      "API product design",
-      "Commercial prioritization"
-    ],
+    "bullet": "Grew ride-hailing transactions 50%, payout volume 40%, and acquired 100K users by defining payment collection, payout & pre-authorization APIs, managing pitches and leading integrations with Google, ByteDance, Grab & Lazada.",
+    "framing": "Connect enterprise business models to collection, payout, and pre-authorization capabilities.",
+    "context": "Enterprise partners needed different money-movement capabilities: collecting payments, sending payouts, and reserving funds before final settlement. Each partner’s business model had to translate into a usable product and integration path.",
+    "choice": "I defined collection, payout, and pre-authorization APIs, managed pitches, and led integrations with Google, ByteDance, Grab, and Lazada. Shared capabilities provided a foundation while partner-specific needs remained explicit.",
+    "delivery": "Worked through partner opportunities and business models, translating the commercial conversation into the right payment capability. Shaped collection, payout, and pre-authorization flows, including the fund-flow, ledger, and operating requirements behind them. Coordinated requirements, documentation, testing, partner readiness, go-live, and operating contacts across both companies.",
     "actions": [
       [
-        "Translated business models into payment flows",
-        "Worked with Business and Sales on partner opportunities, pitches, requirements, and solution design. Collection, disbursement, and pre-authorization needed different product models."
+        "Connected pitches to solution design",
+        "Worked through partner opportunities and business models, translating the commercial conversation into the right payment capability."
       ],
       [
-        "Avoided forcing payouts into a collection model",
-        "Defined the money-out journey with fund-flow, ledger, finance, and accounting requirements, rather than treating it as reversed checkout."
+        "Defined three API product areas",
+        "Shaped collection, payout, and pre-authorization flows, including the fund-flow, ledger, and operating requirements behind them."
       ],
       [
-        "Built shared capabilities with explicit exceptions",
-        "Used common contracts and integration sequences where appropriate, while separating partner-specific experience and compliance requirements."
-      ],
-      [
-        "Owned the path to a working launch",
-        "Coordinated documentation, testing, partner readiness, operating contacts, go-live, and monitoring across both companies. Results describe the portfolio, not every named partner individually."
+        "Led integrations to launch",
+        "Coordinated requirements, documentation, testing, partner readiness, go-live, and operating contacts across both companies."
       ]
-    ]
+    ],
+    "outcome": "Across the enterprise portfolio, ride-hailing transactions grew 50%, payout volume grew 40%, and the integrations acquired 100K users. These are portfolio results, not separate claims for each named partner.",
+    "lesson": "The API product included the pitch, business model, integration experience, and operating path to a successful launch.",
+    "flow": [
+      "Partner opportunity & pitch",
+      "Collection, payout & pre-authorization APIs",
+      "Integration & launch",
+      "Portfolio growth"
+    ],
+    "skills": [
+      "Enterprise product design",
+      "API strategy",
+      "Commercial delivery"
+    ],
+    "highlight": "100K users"
   },
   "cake-investment": {
-    "framing": "Turn a product gap into a new investment proposition and revenue line.",
-    "context": "Cake’s existing investment proposition was narrow, and a fund partnership was expected to end. Demand for stock investing and other assets created an opportunity, but adding isolated partner products would leave customers with fragmented accounts and portfolio views. The commercial question was how investment could become a stronger reason to keep financial activity inside Cake.",
-    "choice": "I assessed market trends, competing offers, and behavior from the previous product, then proposed a centralized customer experience backed by specialist partners. Stock trading came first. The initial scope focused on account opening, funding, trading, market information, and watchlists; broader portfolio features and other asset classes were phased later.",
-    "delivery": "I led the roadmap and partner integration across product, engineering, design, commercial, legal, compliance, security, finance, and operations. With much of the securities backend owned by a partner, we had to map identity, account creation, orders, callbacks, reconciliation, and responsibility across organizations. I translated that work into customer flows, wireframes, milestones, and launch priorities.",
-    "lesson": "New-venture product leadership connects market selection, the commercial model, customer experience, and partner architecture. Sequencing a focused first launch makes a broader platform strategy achievable.",
-    "flow": [
-      "Market & customer opportunity",
-      "Stock-trading MVP",
-      "Regulated partner integration",
-      "Launch, revenue & phased expansion"
-    ],
-    "bullet": "Drove an estimated $100K in annual revenue by analyzing market trends, competitor offerings, and customer behavior to prioritize a roadmap for digital investment products, leading partner integrations, delivery, and launch.",
-    "skills": [
-      "Product strategy",
-      "Commercial judgment",
-      "Regulated partner delivery"
-    ],
+    "bullet": "Drove the expansion of Cake’s investment business into multi-asset investing, navigating regulatory requirements and core banking limitations to secure partnerships & acquire 6K+ accounts in one month ($100K est. annual revenue uplift).",
+    "framing": "Connect customer demand, regulated partnerships, and core banking constraints in a phased investment expansion.",
+    "context": "Cake’s investment proposition was narrow, and an existing fund partnership was approaching its end. Expanding into more assets required specialist partners, regulatory alignment, and a customer journey that could work within core banking limitations.",
+    "choice": "I shaped a broader investment proposition and sequenced stock trading as the first launch. I connected market and customer opportunities with the regulated partner model and the technical constraints of the bank.",
+    "delivery": "Assessed market trends, competitor offerings, and customer behavior to move beyond replacing a single investment product. Aligned the proposed journey and partner responsibilities with regulatory requirements and existing core banking capabilities. Secured partnerships and coordinated account opening, funding, integration requirements, and launch priorities. Stock trading was the first step in the broader roadmap.",
     "actions": [
       [
-        "Reframed the replacement decision",
-        "An ending fund partnership exposed a broader gap. I assessed market trends, competitor offers, and prior product behavior instead of sourcing another isolated investment widget."
+        "Defined the expansion opportunity",
+        "Assessed market trends, competitor offerings, and customer behavior to move beyond replacing a single investment product."
       ],
       [
-        "Defined one experience over specialist partners",
-        "Proposed a centralized customer-facing investment layer, with licensed partners providing the capabilities underneath."
+        "Worked through regulatory and core constraints",
+        "Aligned the proposed journey and partner responsibilities with regulatory requirements and existing core banking capabilities."
       ],
       [
-        "Sequenced a focused first launch",
-        "Prioritized securities account opening, funding, trading, market information, and watchlists. Broader portfolio features and other asset classes stayed in later phases."
-      ],
-      [
-        "Made cross-company delivery concrete",
-        "Mapped identity, account creation, orders, callbacks, reconciliation, and responsibility with the partner; translated the work into wireframes, requirements, milestones, and launch priorities."
+        "Led the partner-to-launch path",
+        "Secured partnerships and coordinated account opening, funding, integration requirements, and launch priorities. Stock trading was the first step in the broader roadmap."
       ]
-    ]
+    ],
+    "outcome": "The expansion acquired 6K+ accounts in one month, with an estimated $100K annual revenue uplift. The broader multi-asset proposition was phased; not every asset class launched at once.",
+    "lesson": "The product work connected market selection, partner structure, regulation, and delivery sequencing around a customer proposition the bank could support.",
+    "flow": [
+      "Market & customer opportunity",
+      "Regulated partner model",
+      "Account-opening & integration",
+      "Launch & phased asset expansion"
+    ],
+    "skills": [
+      "Commercial strategy",
+      "Regulated partnerships",
+      "Technical product design"
+    ],
+    "highlight": "6K+ accounts"
   },
   "cake-travel": {
-    "framing": "Own the customer journey and distribution model, with specialist suppliers behind it.",
-    "context": "Cake already offered travel through partner SDKs, but each provider brought its own interface and release dependencies. Cake had limited control over the catalog, add-ons, or customer journey. A banking-app-only feature also limited the opportunity to distribute the same service through other channels.",
-    "choice": "I reframed the work as a travel-commerce platform Cake could operate and distribute. We would own discovery, booking, payment, and the customer-facing journey, while integrating specialist suppliers through backend adapters. An embeddable mini-app separated routine travel releases from the main native banking app.",
-    "delivery": "I combined market opportunity, current performance, customer needs, and partner operating issues into the product and business case. I led partner solution design, architecture, wireframes, requirements, release milestones, and launch readiness. Flights were the initial MVP, with other services and post-booking capabilities sequenced as later scope.",
-    "lesson": "The product decision changed both delivery and economics: independent releases, a consistent customer journey, and a distribution capability that could extend beyond one host app.",
-    "flow": [
-      "Supplier inventory & adapters",
-      "Shared booking & payment model",
-      "Embeddable mini-app",
-      "Cake and partner distribution"
+    "bullet": "Expanded product portfolio to travel booking ($4B market); launched mini-app platform supporting multi-partner and cross-channel distribution; driving 20% value-added services revenue growth and credit card cross-sell.",
+    "framing": "Own the booking journey while giving specialist suppliers and distribution channels a shared platform.",
+    "context": "Cake offered travel through partner SDKs, leaving the experience tied to supplier interfaces and release schedules. Entering the $4B travel-booking market more deliberately required control of the customer journey and a model that could support multiple suppliers and channels.",
+    "choice": "I reframed travel as a platform Cake could operate and distribute. An embeddable mini-app could own the booking journey while integrating specialist suppliers, and separate travel releases from the native banking app.",
+    "delivery": "Combined market potential, customer needs, existing performance, and partner issues into a case for expanding the travel proposition. Defined a shared journey and booking model with specialist suppliers behind it. Used a mini-app architecture to support multi-partner and cross-channel distribution. Drove partner solution design, requirements, architecture, and launch readiness, connecting travel booking to value-added services and credit-card cross-sell.",
+    "actions": [
+      [
+        "Connected opportunity to the business model",
+        "Combined market potential, customer needs, existing performance, and partner issues into a case for expanding the travel proposition."
+      ],
+      [
+        "Designed for partners and channels",
+        "Defined a shared journey and booking model with specialist suppliers behind it. Used a mini-app architecture to support multi-partner and cross-channel distribution."
+      ],
+      [
+        "Led the launch and portfolio connection",
+        "Drove partner solution design, requirements, architecture, and launch readiness, connecting travel booking to value-added services and credit-card cross-sell."
+      ]
     ],
-    "bullet": "Unlocked $45K in new revenue in the first six months by launching an in-app travel feature built on a scalable, embeddable mini-app architecture, enabling independent releases and distribution across banks and partners.",
+    "outcome": "The travel expansion drove 20% growth in value-added services revenue and supported credit-card cross-sell. The mini-app platform enabled multi-partner and cross-channel distribution.",
+    "lesson": "The architecture decision supported the commercial strategy: more control over the customer journey, more supplier flexibility, and distribution beyond a single host app.",
+    "flow": [
+      "Travel-market opportunity",
+      "Supplier integrations",
+      "Embeddable booking mini-app",
+      "Cross-channel distribution & cross-sell"
+    ],
     "skills": [
       "New ventures",
       "Platform architecture",
-      "Build-versus-integrate"
+      "Commercial product design"
     ],
-    "actions": [
-      [
-        "Challenged the SDK-host model",
-        "Separate supplier interfaces and release schedules limited control of the journey. I combined market opportunity, customer needs, performance, and partner issues into the business case."
-      ],
-      [
-        "Chose what Cake should own",
-        "Kept discovery, booking, payment, and the customer journey under Cake’s control, while integrating specialist inventory through backend adapters."
-      ],
-      [
-        "Designed for more than one host",
-        "Used an embeddable mini-app and common booking model so travel releases could move independently of the native banking app and support other distribution channels."
-      ],
-      [
-        "Kept the launch focused",
-        "Led partner solution design, wireframes, requirements, and readiness around a flights MVP. Sequenced additional services and post-booking capabilities later."
-      ]
-    ]
+    "highlight": "20%"
   },
   "fundiin-ml-risk": {
-    "framing": "Make ML useful inside a risk decision system, with the right evaluation and human boundaries.",
-    "context": "Fundiin’s rule-based screening was becoming harder to maintain, and Risk Operations still carried a substantial manual-review workload. The opportunity was to use combinations of transaction, merchant, device, behavioral, and customer signals more effectively. Overall accuracy would not be a sufficient launch criterion: rare fraud creates class imbalance, and false positives can reject good customers while missed fraud creates real losses.",
-    "choice": "I brought Risk, Data Science, and Engineering together around the operating outcome and the economics of errors. We defined the model’s role, policy constraints, thresholds, and manual-review bands. With limited data-science capacity, we selected AutoML for the initial production iteration so the team could learn from the decision workflow without first building a custom training stack. The tradeoff was less transparency and control, making validation and oversight especially important.",
-    "delivery": "I helped define the meaning and decision-time availability of business features; Data Science owned feature engineering and model training. I also challenged potential leakage from information that would not have been available when the original lending decision was made. We ran the model beside the existing process in shadow mode for roughly two to three months, inspected disagreements, and refined parameters before a staged rollout. Risk retained judgment on uncertain cases, while screening reduced the population requiring manual effort.",
-    "lesson": "The product is the complete decision system: model, policy rules, thresholds, exceptions, monitoring, and human accountability. The resume’s 70% figure describes coverage of expert-identified rejection cases, not a claim of 70% model precision. Data Science owned model training; I connected evaluation and the operating workflow to the business outcome.",
-    "flow": [
-      "Define risk goals & error costs",
-      "Evaluate in shadow mode",
-      "Set thresholds & human review",
-      "Stage deployment & monitor outcomes"
-    ],
-    "bullet": "Partnered with Data Science to deploy ML-based risk models, covering 70% of expert-identified rejection cases and reducing manual-review workload by 50% through automated screening across a $2M monthly portfolio.",
-    "skills": [
-      "ML product judgment",
-      "Evaluation tradeoffs",
-      "Risk operations"
-    ],
+    "bullet": "Halved manual underwriting workload across a $2M monthly loan portfolio by leading product design for Fundiin’s first ML model, defining evaluation criteria, underwriting workflows and rollout strategy with Risk & Data Science.",
+    "framing": "Define the evaluation criteria and operating workflow that turn a first ML model into an underwriting product.",
+    "context": "Manual underwriting work had to keep pace with a $2M monthly loan portfolio. Applying Fundiin’s first ML model required a clear role in the underwriting process and criteria for evaluating whether it was useful to Risk.",
+    "choice": "I led the product design with Risk and Data Science: define evaluation criteria, the workflow around model output, and the rollout strategy. Data Science owned model development; my role connected the capability to underwriting decisions and operations.",
+    "delivery": "Established evaluation criteria against the underwriting task so the first model could be assessed in the context of the work it needed to support. Defined how model output would enter the operating process and how human review fit around it. Worked with Risk and Data Science on the rollout strategy, connecting model evaluation to operational adoption.",
     "actions": [
       [
-        "Aligned on the cost of errors",
-        "Brought Risk, Data Science, and Engineering together around prediction targets, precision/coverage tradeoffs, and the customer and financial costs of wrong decisions."
+        "Defined success with Risk and Data Science",
+        "Established evaluation criteria against the underwriting task so the first model could be assessed in the context of the work it needed to support."
       ],
       [
-        "Chose speed to learning over a custom stack",
-        "With limited data-science capacity, selected AutoML for the first iteration. Data Science owned model training; I connected business features, policy constraints, and the operating workflow."
+        "Designed the underwriting workflow",
+        "Defined how model output would enter the operating process and how human review fit around it."
       ],
       [
-        "Challenged misleading offline performance",
-        "Asked whether proposed signals would have existed at the original decision time, surfacing potential information leakage without treating later-known outcomes as usable inputs."
-      ],
-      [
-        "Validated before changing customer decisions",
-        "Ran alongside the existing process in shadow mode for roughly two to three months, inspected disagreements, then staged rollout with human review for uncertain cases."
+        "Planned the rollout",
+        "Worked with Risk and Data Science on the rollout strategy, connecting model evaluation to operational adoption."
       ]
-    ]
+    ],
+    "outcome": "Manual underwriting workload was halved across the $2M monthly loan portfolio.",
+    "lesson": "The product contribution was the decision framework, workflow, and rollout around ML, with model development and risk ownership kept explicit.",
+    "flow": [
+      "Underwriting task & criteria",
+      "Data Science model",
+      "Risk workflow & human review",
+      "Operational rollout"
+    ],
+    "skills": [
+      "ML product design",
+      "Evaluation criteria",
+      "Risk workflows"
+    ],
+    "highlight": "Halved manual underwriting workload"
   },
   "zalo-payment-conversion": {
-    "framing": "Use customer research to challenge the funnel hypothesis, then experiment on the right problem.",
+    "bullet": "Boosted payment conversion by 20% across 15+ partners by analyzing product health with SQL and Python, conducting 30+ customer interviews, executing 10 A/B-tested funnel experiments and driving new feature releases.",
+    "framing": "Use customer research to challenge the funnel hypothesis, then experiment on the actual problem.",
     "context": "The payment journey lost users between intent and completion. Looking only at aggregate conversion hid different causes: incomplete instrumentation, errors in partner-specific flows, and genuine customer confusion. A drop on a chart told us where to investigate, but did not explain what needed to change.",
-    "choice": "I started with SQL and Python to repair missing events and segment the funnel by partner, interaction step, device, and failure behavior. I paired that analysis with more than 20 customer interviews and usability testing. One important finding overturned our initial belief that layout was causing a drop: customer conversations and segmented behavior pointed to intermittent technical failures later in the journey on a wider range of devices. Reliability became the priority before another screen redesign.",
-    "delivery": "After diagnosing the blockers, I led 10 A/B-tested experiments across content clarity, information hierarchy, call-to-action placement, button treatment, and flow simplification. The work connected customer explanations and observed behavior to a measured funnel segment, rather than treating every drop-off as a design problem. Interview outreach respected consent, with usability testing used where direct contact was unavailable.",
-    "lesson": "Research creates value when it changes the decision. Combining quantitative and qualitative evidence helped us separate missing measurement, technical failure, and customer choice—and stop optimizing the wrong explanation.",
+    "choice": "I combined SQL and Python product-health analysis with more than 30 customer interviews and usability testing. The research challenged an initial layout hypothesis: segmented behavior and customer accounts pointed to downstream reliability issues, changing what we prioritized before further UX experiments.",
+    "delivery": "Repaired missing events and analyzed product health by partner, journey step, device, and failure behavior using SQL and Python. Conducted 30+ customer interviews and paired that insight with usability testing. The evidence challenged the initial layout explanation and redirected attention to reliability. Executed 10 A/B-tested funnel experiments and drove feature releases, connecting the diagnosed problems to improvements across 15+ partners.",
+    "actions": [
+      [
+        "Fixed measurement and segmented the funnel",
+        "Repaired missing events and analyzed product health by partner, journey step, device, and failure behavior using SQL and Python."
+      ],
+      [
+        "Tested the explanation with customers",
+        "Conducted 30+ customer interviews and paired that insight with usability testing. The evidence challenged the initial layout explanation and redirected attention to reliability."
+      ],
+      [
+        "Experimented and shipped changes",
+        "Executed 10 A/B-tested funnel experiments and drove feature releases, connecting the diagnosed problems to improvements across 15+ partners."
+      ]
+    ],
+    "outcome": "Payment conversion improved by 20% across 15+ partners through product-health analysis, 30+ customer interviews, 10 A/B-tested experiments, and new feature releases.",
+    "lesson": "Research mattered because it changed the decision. Combining customer accounts with segmented data helped separate measurement gaps, technical failures, and genuine UX friction.",
     "flow": [
       "Instrument & segment the funnel",
       "Interview & observe customers",
       "Test the cause, including reliability",
       "Experiment & measure conversion"
     ],
-    "bullet": "Increased payment conversion by 20% by using SQL and Python to analyze user drop-off points, conducting 20+ customer interviews, and executing 10 A/B-tested funnel experiments.",
     "skills": [
       "Customer research",
       "Product analytics",
       "Hypothesis correction"
     ],
-    "actions": [
-      [
-        "Fixed the measurement before optimizing",
-        "Found incomplete instrumentation and partner-flow errors. Added missing events and segmented the funnel by partner, step, device, and failure behavior with SQL and Python."
-      ],
-      [
-        "Used research to test the explanation",
-        "Combined 20+ customer interviews with usability testing. A drop-off chart could locate a problem, but customer accounts and observed behavior helped explain it."
-      ],
-      [
-        "Abandoned the layout hypothesis",
-        "Evidence pointed to intermittent downstream failures across a wider range of devices. I redirected attention to reliability before asking for another screen redesign."
-      ],
-      [
-        "Experimented after diagnosing the blockers",
-        "Led 10 A/B-tested changes across content, information hierarchy, CTA placement, button treatment, and flow simplification, contributing to the 20% conversion improvement."
-      ]
-    ]
+    "highlight": "20%"
   },
   "fundiin-analytics": {
+    "bullet": "Cut decision-making time by 40% by standardizing product data collection & building self-service SQL dashboards, enabling Product and senior leadership to independently track performance and prioritize improvements.",
     "framing": "Define the decisions first, then the events, cohorts, and dashboards needed to support them.",
     "context": "Fundiin already collected some data, but tracking had developed through ad hoc logging rather than a deliberate analytics plan. Teams relied on the real-time operational database, and data extraction usually required a developer. The CEO maintained a large Excel analysis, while Product and other teams had limited access to analysis or had to wait for someone to prepare it. Collecting more logs alone would not establish which questions the data needed to answer.",
     "choice": "I treated analytics as a product for internal users. I started with the goals and decisions Product and leadership wanted to make, then worked backward to the metrics, cohorts, events, and properties those questions required. This made the collection plan and dashboard scope follow business questions instead of the fields that happened to be available in the operational database.",
-    "delivery": "I defined conventions for event tracking, clarified what should be collected and why, and set dashboard requirements against the agreed analysis goals. I worked with Engineering to implement the tracking and consolidated fragmented data into self-serve SQL dashboards. I also documented the events, cohort definitions, and available data so teams could interpret and use the analysis without depending on a developer for every request.",
-    "lesson": "The dashboard was the last part of the work. Shared questions, collection conventions, and definitions made the data usable; documentation and self-service access changed who could act on it. Designing analytics around decisions helped Product and leadership move from manual extraction toward a common view of performance.",
-    "flow": [
-      "Product & leadership decisions",
-      "Metrics, cohorts & event conventions",
-      "Tracking implementation & SQL dashboards",
-      "Team guidance & self-serve analysis"
-    ],
-    "bullet": "Cut decision-making time 40% by standardizing product data collection and consolidating fragmented data into self-serve SQL dashboards for product and leadership teams to track performance and prioritize improvements.",
-    "skills": [
-      "Product analytics",
-      "Event instrumentation",
-      "SQL dashboards",
-      "Internal product discovery",
-      "Team enablement"
-    ],
+    "delivery": "Worked from the goals and questions Product and leadership needed to answer before deciding what additional data to collect. This replaced an approach driven by whichever logs and database fields were already available. Specified which events and properties should be recorded, what they were intended to measure, and how cohort definitions related to the analysis. The convention gave teams a shared basis for tracking and interpretation. Worked with Engineering to implement the tracking requirements and made the collection plan consistent with the questions the dashboards needed to answer. My role connected product goals, event design, and delivery. Consolidated fragmented product data into dashboards for performance tracking and prioritization. Leadership gained clearer analysis alongside the manual Excel work, and teams had a more direct way to answer recurring questions. Documented the tracked events, cohort conventions, and available data. That guidance helped teams use the analysis and reduced their reliance on developer-led extraction for routine decisions.",
     "actions": [
       [
         "Started with the decisions",
@@ -452,6 +411,127 @@
         "Made the data understandable to other teams",
         "Documented the tracked events, cohort conventions, and available data. That guidance helped teams use the analysis and reduced their reliance on developer-led extraction for routine decisions."
       ]
-    ]
+    ],
+    "outcome": "Standardized data collection and self-service SQL dashboards cut decision-making time by 40%. Product and senior leadership could independently track performance and prioritize improvements.",
+    "lesson": "The dashboard was the last part of the work. Shared questions, collection conventions, and definitions made the data usable; documentation and self-service access changed who could act on it. Designing analytics around decisions helped Product and leadership move from manual extraction toward a common view of performance.",
+    "flow": [
+      "Product & leadership decisions",
+      "Metrics, cohorts & event conventions",
+      "Tracking implementation & SQL dashboards",
+      "Team guidance & self-serve analysis"
+    ],
+    "skills": [
+      "Product analytics",
+      "Event instrumentation",
+      "SQL dashboards",
+      "Internal product discovery",
+      "Team enablement"
+    ],
+    "highlight": "40%"
+  },
+  "cake-ai-adoption": {
+    "bullet": "Established a foundation for consumer AI adoption at Cake by scaling AI-assisted payments to 500K transactions through redesign user journeys to simplify steps and improve transparency, gaining media interest and awards for innovation.",
+    "framing": "Simplify the payment journey and make AI output clear enough for customers to review and use.",
+    "context": "An AI payment feature needed to fit an everyday banking task. Customers had to understand what the system had extracted, review the payment, and authorize it without unnecessary steps or uncertainty.",
+    "choice": "I focused on the customer journey: simplify the path from payment information to a reviewable transaction, make the result transparent, and preserve explicit customer review and authorization.",
+    "delivery": "Worked on the steps customers followed to use AI-assisted payments, reducing friction between providing payment information and reviewing the transaction. Kept extracted payment information visible and reviewable so customers could understand and correct the draft before authorizing it. Connected the journey redesign to use of AI-assisted payments at scale, rather than stopping at a prototype or a feature announcement.",
+    "actions": [
+      [
+        "Redesigned the payment journey",
+        "Worked on the steps customers followed to use AI-assisted payments, reducing friction between providing payment information and reviewing the transaction."
+      ],
+      [
+        "Made the AI output clear",
+        "Kept extracted payment information visible and reviewable so customers could understand and correct the draft before authorizing it."
+      ],
+      [
+        "Carried the feature into adoption",
+        "Connected the journey redesign to use of AI-assisted payments at scale, rather than stopping at a prototype or a feature announcement."
+      ]
+    ],
+    "outcome": "AI-assisted payments scaled to 500K transactions through simpler, more transparent journeys. The work gained media interest and awards for innovation.",
+    "lesson": "Consumer AI adoption depended on a clear, trustworthy transaction journey as well as the model capability. Roadmap approval and shipped adoption are separate parts of that work.",
+    "flow": [
+      "Payment information",
+      "AI-assisted transaction draft",
+      "Customer review & authorization",
+      "Payment completion"
+    ],
+    "skills": [
+      "Consumer AI adoption",
+      "Journey design",
+      "Human-in-the-loop design"
+    ],
+    "highlight": "500K transactions"
+  },
+  "fundiin-credit-bureau": {
+    "bullet": "Secured Vietnam’s first fintech partnership with the National Credit Bureau by redesigning loan-data models and regulatory reporting, contributing to 70% lower bad debt and unlocking 10 new financial institution partnerships.",
+    "framing": "Treat loan-data design and regulatory reporting as foundations for a new institutional partnership.",
+    "context": "A partnership with the National Credit Bureau required Fundiin’s loan-data models and regulatory reporting to support the relationship. This made the underlying data design part of the partnership opportunity.",
+    "choice": "I connected partnership requirements to the product and data work, redesigning loan-data models and regulatory reporting so Fundiin could establish the credit-bureau relationship.",
+    "delivery": "Identified the loan-data and reporting work needed to support the National Credit Bureau partnership. Led changes to the loan-data models and regulatory reporting rather than treating the partnership as a commercial agreement alone. Brought the data and reporting work together with the partnership effort, creating a basis for further financial-institution relationships.",
+    "actions": [
+      [
+        "Connected the partnership to data requirements",
+        "Identified the loan-data and reporting work needed to support the National Credit Bureau partnership."
+      ],
+      [
+        "Redesigned models and reporting",
+        "Led changes to the loan-data models and regulatory reporting rather than treating the partnership as a commercial agreement alone."
+      ],
+      [
+        "Secured the partnership foundation",
+        "Brought the data and reporting work together with the partnership effort, creating a basis for further financial-institution relationships."
+      ]
+    ],
+    "outcome": "The work secured Vietnam’s first fintech partnership with the National Credit Bureau, contributed to 70% lower bad debt, and unlocked 10 new financial-institution partnerships.",
+    "lesson": "In financial partnerships, data and reporting capabilities can determine which commercial relationships a company is able to support.",
+    "flow": [
+      "Credit-bureau requirements",
+      "Loan-data model redesign",
+      "Regulatory reporting",
+      "Partnership & institutional expansion"
+    ],
+    "skills": [
+      "Data product design",
+      "Regulatory reporting",
+      "Partnership execution"
+    ],
+    "highlight": "70% lower bad debt"
+  },
+  "fundiin-leadership": {
+    "bullet": "Earned the Rising Star Award by scaling PM recruiting and training frameworks, mentoring 5 PMs and leading partner initiatives with Visa and Google Accelerator, shaping product scope from terms negotiation through execution.",
+    "framing": "Develop PM capability while carrying partner initiatives from negotiation into execution.",
+    "context": "Fundiin’s product capability needed to grow alongside its platform and partner work. Recruiting and training PMs, and shaping external initiatives, were part of building that capability.",
+    "choice": "I scaled recruiting and training frameworks, mentored five PMs, and led partner initiatives with Visa and Google Accelerator. I worked on product scope from the terms-negotiation stage through execution.",
+    "delivery": "Developed PM recruiting and training frameworks to support the growing product organization. Worked directly with five PMs to develop their product capability alongside the organization’s delivery responsibilities. Led initiatives with Visa and Google Accelerator, connecting terms negotiation to product scope and execution.",
+    "actions": [
+      [
+        "Scaled recruiting and training",
+        "Developed PM recruiting and training frameworks to support the growing product organization."
+      ],
+      [
+        "Mentored five PMs",
+        "Worked directly with five PMs to develop their product capability alongside the organization’s delivery responsibilities."
+      ],
+      [
+        "Carried partner initiatives through execution",
+        "Led initiatives with Visa and Google Accelerator, connecting terms negotiation to product scope and execution."
+      ]
+    ],
+    "outcome": "The work earned the Rising Star Award and combined five PMs mentored with recruiting, training, and partner-initiative leadership.",
+    "lesson": "Product leadership included developing the team and shaping the conditions for delivery, as well as owning individual product launches.",
+    "flow": [
+      "Recruiting & training frameworks",
+      "Five PMs mentored",
+      "Partner terms & product scope",
+      "Initiative execution"
+    ],
+    "skills": [
+      "PM development",
+      "Partner negotiation",
+      "Product leadership"
+    ],
+    "highlight": "mentoring 5 PMs"
   }
 }

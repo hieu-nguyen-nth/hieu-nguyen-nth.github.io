@@ -15,17 +15,20 @@ Product leader working across AI products, platforms, and new ventures. Berkeley
 
 ## Professional decision stories
 
-- [Cake by VPBank: Advance AI-first banking and the product team’s operating model](stories/cake-ai.html)
-- [Cake by VPBank: Launch stock trading within a broader investment strategy](stories/cake-investment.html)
-- [Cake by VPBank: Give Risk a control plane, not an engineering queue](stories/cake-risk.html)
-- [Cake by VPBank: Build a travel business on an embeddable mini-app platform](stories/cake-travel.html)
-- [Fundiin: Build a scalable multi-lender platform](stories/fundiin-lenders.html)
-- [Fundiin: Launch a new credit behavior through familiar QR payments](stories/fundiin-qr.html)
-- [Fundiin: Redesign the core while the business keeps running](stories/fundiin-core.html)
-- [Fundiin: Scale risk screening with ML and human judgment](stories/fundiin-ml-risk.html)
-- [ZaloPay · VNG: Open a new cross-border product in six months](stories/zalo-remittance.html)
-- [ZaloPay · VNG: Build enterprise integrations around reusable payment capabilities](stories/zalo-apis.html)
-- [ZaloPay · VNG: Find the real payment friction through data and customer interviews](stories/zalo-payment-conversion.html)
-- [Fundiin: Build product analytics around the decisions teams need to make](stories/fundiin-analytics.html)
+- [Cake by VPBank: Set the direction for Cake’s first customer-facing AI features](stories/cake-ai.html)
+- [Cake by VPBank: Let Risk deploy controls in hours across product lines](stories/cake-risk.html)
+- [Cake by VPBank: Expand investment products around a multi-asset proposition](stories/cake-investment.html)
+- [Cake by VPBank: Build a travel platform for multiple partners and channels](stories/cake-travel.html)
+- [Cake by VPBank: Make AI-assisted payments useful at consumer scale](stories/cake-ai-adoption.html)
+- [Fundiin: Expand loan funding through a scalable multi-lender platform](stories/fundiin-lenders.html)
+- [Fundiin: Find a new credit use case among existing low-risk borrowers](stories/fundiin-qr.html)
+- [Fundiin: Overhaul the lending core while the business keeps running](stories/fundiin-core.html)
+- [Fundiin: Design Fundiin’s first ML underwriting product with Risk and Data Science](stories/fundiin-ml-risk.html)
+- [Fundiin: Make loan data ready for a national credit-bureau partnership](stories/fundiin-credit-bureau.html)
+- [Fundiin: Build analytics around the decisions teams need to make](stories/fundiin-analytics.html)
+- [Fundiin: Grow product capability through PM development and partner initiatives](stories/fundiin-leadership.html)
+- [ZaloPay · VNG: Launch ZaloPay’s first cross-border remittance product](stories/zalo-remittance.html)
+- [ZaloPay · VNG: Turn enterprise partner needs into shared payment APIs](stories/zalo-apis.html)
+- [ZaloPay · VNG: Improve conversion by finding the actual payment failure](stories/zalo-payment-conversion.html)
 
 Use repository links for detailed implementation evidence. Distinguish professional work from independent projects and aspirations from achieved outcomes.

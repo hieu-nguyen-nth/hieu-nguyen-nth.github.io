@@ -10,48 +10,6 @@ def narrative(st):
  s=d[st['id']]
  return f'<p class="eyebrow">{E(st["company"])} · {E(st["tag"])}</p><h2>{E(st["title"])}</h2><p class="reader-framing">{E(s["framing"])}</p><p class="reader-outcome">{E(st["outcome"])}</p><section><h3>What made this hard</h3><p>{E(s["context"])}</p></section><section><h3>The choice I made</h3><p>{E(s["choice"])}</p></section><section><h3>What I did</h3>{actions(st)}</section><section><h3>What I took from it</h3><p>{E(s["lesson"])}</p></section><div class="story-skills" aria-label="Strengths demonstrated">'+''.join(f'<span>{E(k)}</span>' for k in s['skills'])+f'</div><a class="text-link" href="../stories/{st["id"]}.html">Open full story ↗</a>'
 
-# The journey presents each achievement once, linked straight to its full story.
-company_notes={
- 'Cake by VPBank': {'role':'Senior Technical Product Manager', 'stories':[
-  ('cake-ai','Drove AI banking roadmaps and transfer parsing; AI workflows cut PM preparation effort ~50%.'),
-  ('cake-investment','Launched investment products contributing an estimated $100K in annual revenue.'),
-  ('cake-risk','Built configurable risk controls, cutting deployment from days to ~1 hour.'),
-  ('cake-travel','Launched an embeddable travel mini-app generating $45K in its first six months.')
- ]},
- 'Fundiin': {'role':'Principal / Senior Product Manager', 'stories':[
-  ('fundiin-lenders','Built a multi-lender platform, expanding monthly funding capacity 10× ($2M → $20M).'),
-  ('fundiin-qr','QR Pay-Later reached 20K first-month users and 50% of loan volume in eight months.'),
-  ('fundiin-core','Redesigned the core for 4× loan-volume growth and 30% lower operating costs.'),
-  ('fundiin-ml-risk','ML risk screening halved manual review across a $2M monthly portfolio.')
- ]},
- 'ZaloPay · VNG': {'role':'Product Manager / Associate PM', 'stories':[
-  ('zalo-apis','Grew ride-hailing transactions 50%, payout volume 40%, and acquired 100K users through enterprise integrations.'),
-  ('zalo-remittance','Launched cross-border remittance in six months, leading a 20-person team.'),
-  ('zalo-payment-conversion','Improved payment conversion 20% through customer interviews, funnel analysis, and 10 A/B-tested experiments.')
- ]}
-}
-index=(R/'index.html').read_text()
-logos={'Cake by VPBank':'cake','Fundiin':'fundiin','ZaloPay · VNG':'zalopay'}
-company_html=''
-highlights={'cake-ai':'AI banking','cake-investment':'$100K','cake-risk':'~1 hour','cake-travel':'$45K','fundiin-lenders':'10×','fundiin-qr':'50%','fundiin-core':'4×','fundiin-ml-risk':'halved manual review','zalo-apis':'100K users','zalo-remittance':'six months','zalo-payment-conversion':'20%'}
-def achievement_text(sid,copy):
- return E(copy).replace(E(highlights[sid]),'<strong>'+E(highlights[sid])+'</strong>',1)
-for exp in p['experience']:
- name=exp['organization'];note=company_notes[name]
- links=''.join(f'<li><a id="{sid}" href="stories/{sid}.html"><span>{achievement_text(sid,copy)}</span><span class="journey-arrow" aria-hidden="true">↗</span></a></li>' for sid,copy in note['stories'])
- company_html+=f'<article class="journey-step"><div class="journey-logo"><img src="assets/organizations/{logos[name]}.png" alt="" width="32" height="32"></div><header class="journey-company"><h3>{E(name)}</h3><p>{E(note["role"])}</p><span>{E(exp["period"])}</span></header><ul class="journey-achievements">{links}</ul></article>'
-education_html=''
-for i,x in enumerate(p['education']):
- school='Berkeley Haas' if i==0 else 'National Economics University'
- education_html+=f'<article class="journey-school"><div class="journey-school-name"><img src="assets/organizations/{"berkeley" if i==0 else "neu"}.png" alt="" width="28" height="28"><h3>{school}</h3></div><p class="journey-degree">{E(x["degree"])} · {E(x["graduation"])}</p><p class="journey-school-focus">{E(x["focus"])}</p></article>'
-icon='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12c5 3 13 3 18 0M12 12v4"/></svg>'
-home=f'<section id="experience" class="section journey-section" aria-labelledby="journey-heading"><header class="journey-heading"><h2 id="journey-heading">{icon}Professional journey</h2><a class="text-link" href="resume/">Interactive resume ↗</a></header><div class="journey-track">{company_html}</div><div class="journey-education"><p class="eyebrow">EDUCATION</p><div class="journey-schools">{education_html}</div></div></section>'
-index=re.sub(r'<section id="experience".*?</section>(?=<section id="beyond")',lambda _:home,index,flags=re.S)
-index=re.sub(r'<link rel="stylesheet" href="styles/career-stories\.css[^"]*">','',index)
-index=re.sub(r'<link rel="stylesheet" href="styles/journey\.css[^"]*">','',index)
-index=index.replace('</head>','<link rel="stylesheet" href="styles/journey.css"></head>')
-(R/'index.html').write_text(index)
-
 # Add concrete action sections to the standalone pages without repeating the old delivery paragraph.
 for st in p['career_stories']:
  f=R/st['detail_page'];s=f.read_text()
@@ -64,9 +22,16 @@ groups=''
 for exp in p['experience']:
  name=exp['organization'];stories=[st for st in p['career_stories'] if st['company']==name]
  logo={'Cake by VPBank':'cake','Fundiin':'fundiin','ZaloPay · VNG':'zalopay'}[name]
- groups+=f'<section class="resume-company"><header><img src="../assets/organizations/{logo}.png" alt="" width="30" height="30"><div><h2>{E(name)}</h2><p>{E(exp["role"])} · {E(exp["period"])}</p></div></header><ul class="resume-bullets">'
+ role_line=exp['role'] if '(' in exp['role'] else exp['role']+' · '+exp['period']
+ groups+=f'<section class="resume-company"><header><img src="../assets/organizations/{logo}.png" alt="" width="30" height="30"><div><h2>{E(name)}</h2><p>{E(role_line)}</p><p class="company-context">{E(exp.get("context",""))}</p></div></header><ul class="resume-bullets">'
+ last_group=None
  for st in stories:
-  groups+=f'<li><details class="resume-story" id="{st["id"]}"><summary><span>{E(d[st["id"]]["bullet"])}</span><span class="read-story-label">Story <span aria-hidden="true">↗</span></span></summary><div class="resume-inline">{narrative(st)}</div></details></li>'
+  group=st.get('group') or exp.get('scope','')
+  if group!=last_group:
+   groups+='<li class="resume-group-heading">'+E(group)+'</li>';last_group=group
+  bullet=E(d[st['id']]['bullet']);highlight=d[st['id']].get('highlight','')
+  if highlight:bullet=bullet.replace(E(highlight),'<mark class="resume-highlight">'+E(highlight)+'</mark>',1)
+  groups+=f'<li><details class="resume-story" id="{st["id"]}"><summary><span>{bullet}</span><span class="read-story-label">Story <span aria-hidden="true">↗</span></span></summary><div class="resume-inline">{narrative(st)}</div></details></li>'
  groups+=''.join('<li class="resume-plain-bullet">'+E(b)+'</li>' for b in exp.get('additional_bullets',[]))
  groups+='</ul></section>'
 education=''.join(f'<article><h3>{E(x["school"])}</h3><p>{E(x["degree"])} · {E(x["graduation"])}</p><p>{E(x["focus"])}</p></article>' for x in p['education'])
