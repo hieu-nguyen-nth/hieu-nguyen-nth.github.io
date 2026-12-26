@@ -31,4 +31,10 @@ Product leader working across AI products, platforms, and new ventures. Berkeley
 - [ZaloPay · VNG: Turn enterprise partner needs into shared payment APIs](stories/zalo-apis.html)
 - [ZaloPay · VNG: Improve conversion by finding the actual payment failure](stories/zalo-payment-conversion.html)
 
+## Education
+
+- University of California, Berkeley, Haas School of Business: Master of Business Administration, May 2028.
+- National Economics University, Hanoi: Bachelor, Marketing Management, June 2021.
+- Fulbright University Vietnam: Co-Design Year · gap year, 2018. [My reflection on the co-design year](https://fulbright.edu.vn/nguyen-trung-hieu-on-fulbrights-community)
+
 Use repository links for detailed implementation evidence. Distinguish professional work from independent projects and aspirations from achieved outcomes.

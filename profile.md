@@ -4,7 +4,7 @@ Product leader · AI products, platforms & new ventures
 
 I’m a product manager pursuing my MBA at Berkeley Haas. Before Haas, I built AI banking and investment products at Cake, lending platforms at Fundiin, and enterprise payments at ZaloPay. I connect customer research and business strategy with technical product design—from launching new revenue streams to scaling core platforms and putting AI and ML into use.
 
-I’m also building an AI system for career and everyday tasks: Codex skills and Notion workflows for research, application drafts, and follow-ups, with human review.
+I build small tools to work through problems I know firsthand—keeping in touch with people, making notes useful, and understanding customer feedback. My GitHub has the working code, experiments, and decisions behind them.
 
 ## Professional background
 
@@ -39,6 +39,14 @@ A global perspective on AI-native products, business models, and scaling across 
 Bachelor, Marketing Management | June 2021
 
 Marketing taught me to connect customer needs with product and business decisions. I apply that foundation to product design, pricing, quality, distribution, promotion, and monetization.
+
+### Fulbright University Vietnam
+
+Co-Design Year · gap year | 2018
+
+During a gap year, I joined 54 co-design students helping shape Vietnam’s first liberal arts university. Learning across disciplines and welcoming students and families taught me to listen across perspectives and build with the people a system serves.
+
+[My reflection on the co-design year](https://fulbright.edu.vn/nguyen-trung-hieu-on-fulbrights-community) · [University](https://fulbright.edu.vn/)
 
 ## Independent projects
 
@@ -83,6 +91,14 @@ Stack: Codex, Reusable skills, Notion, MCP.
 Status: Reference implementation. The public repository contains a fictional demonstration, schemas, methods, and design decisions. It does not contain private candidate records or establish a live automated installation.
 
 [Full case study](projects/personal-recruiting-system.html) · [Repository](https://github.com/hieu-nguyen-nth/personal-recruiting-system)
+
+### Local Knowledge Wiki
+
+Builds a searchable Obsidian wiki and answers questions with local Gemma, retrieval, and source citations.
+
+Status: Local prototype · runs offline after setup.
+
+[Code and approach](https://github.com/hieu-nguyen-nth/personal-wiki-local-gemma-rag)
 
 ## Selected professional stories
 
@@ -218,7 +234,7 @@ Challenge: A partnership with the National Credit Bureau required Fundiin’s lo
 
 My contribution: I connected partnership requirements to the product and data work, redesigning loan-data models and regulatory reporting so Fundiin could establish the credit-bureau relationship.
 
-Result: The work secured Vietnam’s first fintech partnership with the National Credit Bureau, contributed to 70% lower bad debt, and unlocked 10 new financial-institution partnerships.
+Result: The work secured Vietnam’s first fintech partnership with the National Credit Bureau and unlocked 10 new financial-institution partnerships. It also contributed to 70% lower bad debt.
 
 - Connected the partnership to data requirements: Identified the loan-data and reporting work needed to support the National Credit Bureau partnership.
 - Redesigned models and reporting: Led changes to the loan-data models and regulatory reporting rather than treating the partnership as a commercial agreement alone.

@@ -32,7 +32,7 @@
       "Competitive analysis",
       "Roadmap prioritization"
     ],
-    "highlight": "3 features"
+    "highlights": []
   },
   "cake-risk": {
     "bullet": "Cut fraud-control deployment time from days to hours by designing a real-time risk engine with Risk across all product lines, translating operational workflows & data models into configurable tools serving 1M monthly active users (MAUs).",
@@ -67,7 +67,7 @@
       "Internal product discovery",
       "Platform delivery"
     ],
-    "highlight": "days to hours"
+    "highlights": []
   },
   "fundiin-qr": {
     "bullet": "Identified an untapped credit opportunity among existing low-risk borrowers and launched a 0-to-1 QR Pay-Later product on national payment rails, tripling MAUs and capturing 50% of company loan volume within eight months.",
@@ -102,7 +102,7 @@
       "0-to-1 product development",
       "Payment rails"
     ],
-    "highlight": "tripling MAUs"
+    "highlights": []
   },
   "fundiin-lenders": {
     "bullet": "Grew monthly loan funding capacity 10x ($2M to $20M) by leading business case, product design and launch of a scalable multi-lender platform with standardized loan models and integrations across 3 financial institutions.",
@@ -137,7 +137,9 @@
       "Platform design",
       "Financial partnerships"
     ],
-    "highlight": "10x"
+    "highlights": [
+      "10x ($2M to $20M)"
+    ]
   },
   "fundiin-core": {
     "bullet": "Drove an end-to-end core-infrastructure overhaul from requirements to migration & rollout, aligning stakeholders across 5 departments, scaling revenue volume 4x while reducing operating costs 30% and halving time-to-market.",
@@ -172,7 +174,7 @@
       "Stakeholder alignment",
       "Migration planning"
     ],
-    "highlight": "4x"
+    "highlights": []
   },
   "zalo-remittance": {
     "bullet": "Spearheaded ZaloPay’s first cross-border remittance product in 6 months, leading 30+ Business, Legal, Finance, and Engineering members across partnerships, tech delivery, and GTM to open a new revenue stream in a $16B market.",
@@ -207,7 +209,7 @@
       "Cross-functional leadership",
       "Regulated product delivery"
     ],
-    "highlight": "30+"
+    "highlights": []
   },
   "zalo-apis": {
     "bullet": "Grew ride-hailing transactions 50%, payout volume 40%, and acquired 100K users by defining payment collection, payout & pre-authorization APIs, managing pitches and leading integrations with Google, ByteDance, Grab & Lazada.",
@@ -242,7 +244,7 @@
       "API strategy",
       "Commercial delivery"
     ],
-    "highlight": "100K users"
+    "highlights": []
   },
   "cake-investment": {
     "bullet": "Drove the expansion of Cake’s investment business into multi-asset investing, navigating regulatory requirements and core banking limitations to secure partnerships & acquire 6K+ accounts in one month ($100K est. annual revenue uplift).",
@@ -277,7 +279,7 @@
       "Regulated partnerships",
       "Technical product design"
     ],
-    "highlight": "6K+ accounts"
+    "highlights": []
   },
   "cake-travel": {
     "bullet": "Expanded product portfolio to travel booking ($4B market); launched mini-app platform supporting multi-partner and cross-channel distribution; driving 20% value-added services revenue growth and credit card cross-sell.",
@@ -312,7 +314,7 @@
       "Platform architecture",
       "Commercial product design"
     ],
-    "highlight": "20%"
+    "highlights": []
   },
   "fundiin-ml-risk": {
     "bullet": "Halved manual underwriting workload across a $2M monthly loan portfolio by leading product design for Fundiin’s first ML model, defining evaluation criteria, underwriting workflows and rollout strategy with Risk & Data Science.",
@@ -347,7 +349,7 @@
       "Evaluation criteria",
       "Risk workflows"
     ],
-    "highlight": "Halved manual underwriting workload"
+    "highlights": []
   },
   "zalo-payment-conversion": {
     "bullet": "Boosted payment conversion by 20% across 15+ partners by analyzing product health with SQL and Python, conducting 30+ customer interviews, executing 10 A/B-tested funnel experiments and driving new feature releases.",
@@ -382,7 +384,9 @@
       "Product analytics",
       "Hypothesis correction"
     ],
-    "highlight": "20%"
+    "highlights": [
+      "20% across 15+ partners"
+    ]
   },
   "fundiin-analytics": {
     "bullet": "Cut decision-making time by 40% by standardizing product data collection & building self-service SQL dashboards, enabling Product and senior leadership to independently track performance and prioritize improvements.",
@@ -427,7 +431,7 @@
       "Internal product discovery",
       "Team enablement"
     ],
-    "highlight": "40%"
+    "highlights": []
   },
   "cake-ai-adoption": {
     "bullet": "Established a foundation for consumer AI adoption at Cake by scaling AI-assisted payments to 500K transactions through redesign user journeys to simplify steps and improve transparency, gaining media interest and awards for innovation.",
@@ -462,7 +466,9 @@
       "Journey design",
       "Human-in-the-loop design"
     ],
-    "highlight": "500K transactions"
+    "highlights": [
+      "500K transactions"
+    ]
   },
   "fundiin-credit-bureau": {
     "bullet": "Secured Vietnam’s first fintech partnership with the National Credit Bureau by redesigning loan-data models and regulatory reporting, contributing to 70% lower bad debt and unlocking 10 new financial institution partnerships.",
@@ -484,7 +490,7 @@
         "Brought the data and reporting work together with the partnership effort, creating a basis for further financial-institution relationships."
       ]
     ],
-    "outcome": "The work secured Vietnam’s first fintech partnership with the National Credit Bureau, contributed to 70% lower bad debt, and unlocked 10 new financial-institution partnerships.",
+    "outcome": "The work secured Vietnam’s first fintech partnership with the National Credit Bureau and unlocked 10 new financial-institution partnerships. It also contributed to 70% lower bad debt.",
     "lesson": "In financial partnerships, data and reporting capabilities can determine which commercial relationships a company is able to support.",
     "flow": [
       "Credit-bureau requirements",
@@ -497,7 +503,10 @@
       "Regulatory reporting",
       "Partnership execution"
     ],
-    "highlight": "70% lower bad debt"
+    "highlights": [
+      "Vietnam’s first fintech partnership with the National Credit Bureau",
+      "10 new financial institution partnerships"
+    ]
   },
   "fundiin-leadership": {
     "bullet": "Earned the Rising Star Award by scaling PM recruiting and training frameworks, mentoring 5 PMs and leading partner initiatives with Visa and Google Accelerator, shaping product scope from terms negotiation through execution.",
@@ -532,6 +541,8 @@
       "Partner negotiation",
       "Product leadership"
     ],
-    "highlight": "mentoring 5 PMs"
+    "highlights": [
+      "mentoring 5 PMs"
+    ]
   }
 }

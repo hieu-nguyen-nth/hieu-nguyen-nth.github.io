@@ -2,7 +2,7 @@
   "name": "Hieu Nguyen",
   "headline": "Product leader · AI products, platforms & new ventures",
   "introduction": "I’m a product manager pursuing my MBA at Berkeley Haas. Before Haas, I built AI banking and investment products at Cake, lending platforms at Fundiin, and enterprise payments at ZaloPay. I connect customer research and business strategy with technical product design—from launching new revenue streams to scaling core platforms and putting AI and ML into use.",
-  "about": "I’m also building an AI system for career and everyday tasks: Codex skills and Notion workflows for research, application drafts, and follow-ups, with human review.",
+  "about": "I build small tools to work through problems I know firsthand—keeping in touch with people, making notes useful, and understanding customer feedback. My GitHub has the working code, experiments, and decisions behind them.",
   "focus": [
     "AI products",
     "Platforms",
@@ -13,13 +13,26 @@
       "school": "University of California, Berkeley, Haas School of Business",
       "degree": "Master of Business Administration",
       "graduation": "May 2028",
-      "focus": "A global perspective on AI-native products, business models, and scaling across markets. Building research and decision tools alongside the MBA."
+      "focus": "A global perspective on AI-native products, business models, and scaling across markets. Building research and decision tools alongside the MBA.",
+      "short_school": "Berkeley Haas"
     },
     {
       "school": "National Economics University, Hanoi",
       "degree": "Bachelor, Marketing Management",
       "graduation": "June 2021",
-      "focus": "Marketing taught me to connect customer needs with product and business decisions. I apply that foundation to product design, pricing, quality, distribution, promotion, and monetization."
+      "focus": "Marketing taught me to connect customer needs with product and business decisions. I apply that foundation to product design, pricing, quality, distribution, promotion, and monetization.",
+      "short_school": "National Economics University"
+    },
+    {
+      "school": "Fulbright University Vietnam",
+      "short_school": "Fulbright University Vietnam",
+      "degree": "Co-Design Year · gap year",
+      "graduation": "2018",
+      "focus": "During a gap year, I joined 54 co-design students helping shape Vietnam’s first liberal arts university. Learning across disciplines and welcoming students and families taught me to listen across perspectives and build with the people a system serves.",
+      "school_url": "https://fulbright.edu.vn/",
+      "source_url": "https://fulbright.edu.vn/nguyen-trung-hieu-on-fulbrights-community",
+      "source_label": "My reflection on the co-design year",
+      "education_type": "Co-design experience"
     }
   ],
   "experience": [
@@ -183,7 +196,8 @@
       "home_title": "AI roadmap",
       "home_result": "3 prioritized features; leadership-approved roadmap",
       "group": "",
-      "home_highlight": "3 prioritized features"
+      "home_highlight": "3 prioritized features",
+      "emphasize_home": false
     },
     {
       "id": "cake-risk",
@@ -218,7 +232,8 @@
       "home_title": "Risk controls",
       "home_result": "days → hours, across products serving 1M MAUs",
       "group": "",
-      "home_highlight": "1M MAUs"
+      "home_highlight": "1M MAUs",
+      "emphasize_home": false
     },
     {
       "id": "cake-investment",
@@ -253,7 +268,8 @@
       "home_title": "Investment expansion",
       "home_result": "6K+ accounts in one month; $100K estimated annual uplift",
       "group": "",
-      "home_highlight": "6K+ accounts"
+      "home_highlight": "6K+ accounts",
+      "emphasize_home": false
     },
     {
       "id": "cake-travel",
@@ -288,7 +304,8 @@
       "home_title": "Travel platform",
       "home_result": "20% value-added services revenue growth; card cross-sell",
       "group": "",
-      "home_highlight": "20%"
+      "home_highlight": "20%",
+      "emphasize_home": false
     },
     {
       "id": "cake-ai-adoption",
@@ -323,7 +340,8 @@
         "Journey design",
         "Human-in-the-loop design"
       ],
-      "home_highlight": "500K"
+      "home_highlight": "500K",
+      "emphasize_home": true
     },
     {
       "id": "fundiin-lenders",
@@ -358,7 +376,8 @@
       "home_title": "Multi-lender platform",
       "home_result": "10× monthly funding capacity: $2M → $20M",
       "group": "Platform expansion & product innovation",
-      "home_highlight": "10×"
+      "home_highlight": "10×",
+      "emphasize_home": true
     },
     {
       "id": "fundiin-qr",
@@ -393,7 +412,8 @@
       "home_title": "QR Pay-Later",
       "home_result": "3× MAUs; 50% of loan volume within eight months",
       "group": "Platform expansion & product innovation",
-      "home_highlight": "3× MAUs"
+      "home_highlight": "3× MAUs",
+      "emphasize_home": false
     },
     {
       "id": "fundiin-core",
@@ -428,7 +448,8 @@
       "home_title": "Core overhaul",
       "home_result": "4× revenue volume; 30% lower costs; half the time-to-market",
       "group": "Platform expansion & product innovation",
-      "home_highlight": "4×"
+      "home_highlight": "4×",
+      "emphasize_home": false
     },
     {
       "id": "fundiin-ml-risk",
@@ -463,21 +484,22 @@
       "home_title": "ML underwriting",
       "home_result": "50% less manual work across a $2M monthly portfolio",
       "group": "Applied ML, data & product leadership",
-      "home_highlight": "50%"
+      "home_highlight": "50%",
+      "emphasize_home": false
     },
     {
       "id": "fundiin-credit-bureau",
       "company": "Fundiin",
       "title": "Make loan data ready for a national credit-bureau partnership",
       "tag": "Data partnerships · Regulatory reporting",
-      "metric": "70%",
-      "metric_label": "lower bad debt contributed to",
+      "metric": "First",
+      "metric_label": "fintech partnership with the National Credit Bureau",
       "problem": "A partnership with the National Credit Bureau required Fundiin’s loan-data models and regulatory reporting to support the relationship. This made the underlying data design part of the partnership opportunity.",
       "decision": "I connected partnership requirements to the product and data work, redesigning loan-data models and regulatory reporting so Fundiin could establish the credit-bureau relationship.",
-      "outcome": "The work secured Vietnam’s first fintech partnership with the National Credit Bureau, contributed to 70% lower bad debt, and unlocked 10 new financial-institution partnerships.",
+      "outcome": "The work secured Vietnam’s first fintech partnership with the National Credit Bureau and unlocked 10 new financial-institution partnerships. It also contributed to 70% lower bad debt.",
       "detail_page": "stories/fundiin-credit-bureau.html",
       "home_title": "Credit-bureau partnership",
-      "home_result": "contributed to 70% lower bad debt; 10 new institution partnerships",
+      "home_result": "Vietnam’s first fintech credit-bureau partnership; 10 new institution partnerships",
       "group": "Applied ML, data & product leadership",
       "actions": [
         [
@@ -498,7 +520,8 @@
         "Regulatory reporting",
         "Partnership execution"
       ],
-      "home_highlight": "70%"
+      "home_highlight": "10 new institution partnerships",
+      "emphasize_home": false
     },
     {
       "id": "fundiin-analytics",
@@ -543,7 +566,8 @@
       "home_title": "Self-service analytics",
       "home_result": "40% less time to make product decisions",
       "group": "Applied ML, data & product leadership",
-      "home_highlight": "40%"
+      "home_highlight": "40%",
+      "emphasize_home": false
     },
     {
       "id": "fundiin-leadership",
@@ -578,7 +602,8 @@
         "Partner negotiation",
         "Product leadership"
       ],
-      "home_highlight": "5 PMs"
+      "home_highlight": "5 PMs",
+      "emphasize_home": false
     },
     {
       "id": "zalo-remittance",
@@ -613,7 +638,8 @@
       "home_title": "Cross-border remittance",
       "home_result": "first launch in six months; 30+ member team",
       "group": "",
-      "home_highlight": "six months"
+      "home_highlight": "six months",
+      "emphasize_home": false
     },
     {
       "id": "zalo-apis",
@@ -648,7 +674,8 @@
       "home_title": "Enterprise payment APIs",
       "home_result": "+50% ride-hailing transactions; +40% payouts; 100K users",
       "group": "",
-      "home_highlight": "100K users"
+      "home_highlight": "100K users",
+      "emphasize_home": false
     },
     {
       "id": "zalo-payment-conversion",
@@ -683,12 +710,27 @@
       "home_title": "Payment conversion",
       "home_result": "+20% across 15+ partners; 30+ interviews and 10 experiments",
       "group": "",
-      "home_highlight": "+20%"
+      "home_highlight": "+20%",
+      "emphasize_home": true
     }
   ],
   "home_intro": [
     "I’m a product manager pursuing my MBA at Berkeley Haas. Before Haas, I built AI banking and investment products at Cake, lending platforms at Fundiin, and enterprise payments at ZaloPay.",
     "I connect customer research and business strategy with technical product design—from launching new revenue streams to scaling core platforms and putting AI and ML into use.",
-    "I’m also building an AI system for career and everyday tasks: Codex skills and Notion workflows for research, application drafts, and follow-ups, with human review."
+    "I build small tools to work through problems I know firsthand—keeping in touch with people, making notes useful, and understanding customer feedback. My GitHub has the working code, experiments, and decisions behind them."
+  ],
+  "additional_projects": [
+    {
+      "title": "Local Knowledge Wiki",
+      "summary": "Builds a searchable Obsidian wiki and answers questions with local Gemma, retrieval, and source citations.",
+      "status": "Local prototype · runs offline after setup",
+      "stack": [
+        "Python",
+        "Gemma",
+        "MLX",
+        "SQLite"
+      ],
+      "repo": "https://github.com/hieu-nguyen-nth/personal-wiki-local-gemma-rag"
+    }
   ]
 }
