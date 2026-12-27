@@ -2,9 +2,9 @@
 
 Product leader · AI products, platforms & new ventures
 
-My strength is connecting the product experience with the system and business model behind it. I’ve shipped AI-assisted banking, launched new revenue lines, and rebuilt core platforms. Today I apply that operating experience to AI tools for research, decisions, and automation.
+I’m a product manager pursuing my MBA at Berkeley Haas. Before Haas, I built AI banking and investment products at Cake, lending platforms at Fundiin, and enterprise payments at ZaloPay. I connect customer research and business strategy with technical product design—from launching new revenue streams to scaling core platforms and putting AI and ML into use.
 
-I work across AI products, platforms, and new ventures. My experience connects commercial strategy with technical product design: deciding where to invest, what to build or integrate, and how to launch and scale it. At Cake, Fundiin, and ZaloPay, that meant AI banking, stock-trading and travel launches, new credit distribution, multi-lender infrastructure, and enterprise payment capabilities. My independent builds apply the same thinking to research, feedback intelligence, and AI workflows.
+I build small tools to work through problems I know firsthand—keeping in touch with people, making notes useful, and understanding customer feedback. My GitHub has the working code, experiments, and decisions behind them.
 
 ## Professional background
 
@@ -12,19 +12,19 @@ I work across AI products, platforms, and new ventures. My experience connects c
 
 Senior Technical Product Manager | 2025–2026
 
-Led stock-trading and travel launches, including a travel mini-app that generated $45K in six months. Also shipped AI-assisted transfers and configurable risk capabilities.
+Built Cake’s first customer-facing AI roadmap and scaled AI-assisted payments to 500K transactions. Expanded investment products to 6K+ new accounts in one month and launched a travel mini-app platform, alongside risk controls serving 1M MAUs.
 
 ### Fundiin
 
-Principal Product Manager / Senior Product Manager | 2023–2025
+Principal Product Manager (2024–2025); Senior Product Manager (2023–2024) | 2023–2025
 
-Expanded lending capacity from $2M to $20M through a platform now connecting 5+ lenders. Launched QR Pay-Later, redesigned the lending core, and partnered with Data Science on ML risk screening that halved manual-review work.
+Grew monthly funding capacity 10×, launched QR Pay-Later to triple MAUs, and overhauled the lending core for 4× revenue volume. Led ML underwriting product design, credit-bureau integration, self-service analytics, and PM development.
 
 ### ZaloPay · VNG
 
-Product Manager / Associate Product Manager | 2021–2023
+Product Manager (2022–2023); Associate Product Manager (2021–2022) | 2021–2023
 
-Built enterprise payment capabilities for Google, ByteDance, and Grab, growing ride-hailing transactions 50% and payout volume 40%. Launched cross-border remittance and used customer interviews and experiments to improve payment conversion 20%.
+Launched cross-border remittance in six months with a 30+ member team. Defined enterprise payment APIs that grew transaction and payout volume, and improved conversion 20% across 15+ partners through analytics, 30+ interviews, and experiments.
 
 ## Education
 
@@ -40,11 +40,19 @@ Bachelor, Marketing Management | June 2021
 
 Marketing taught me to connect customer needs with product and business decisions. I apply that foundation to product design, pricing, quality, distribution, promotion, and monetization.
 
+### Fulbright University Vietnam
+
+Co-Design Year · gap year | 2018
+
+During a gap year, I joined 54 co-design students helping shape Vietnam’s first liberal arts university. Learning across disciplines and welcoming students and families taught me to listen across perspectives and build with the people a system serves.
+
+[My reflection on the co-design year](https://fulbright.edu.vn/nguyen-trung-hieu-on-fulbrights-community) · [University](https://fulbright.edu.vn/)
+
 ## Independent projects
 
 ### Afield
 
-An AI research companion that suggests subtopics and learning sources, creates cited briefs, and lets you read or listen on your own terms.
+Turns chosen sources into cited briefs and on-demand audio for reading or listening.
 
 My reading was scattered across newsletters, email, blogs, and news sites. Saving more links did not make it easier to connect the ideas or keep up with a topic. A roughly 45-minute trip across the Bay created another opportunity: I could listen when reading a screen was impractical. I wanted the experience to fit my interests and available time, rather than another feed to scroll.
 
@@ -58,7 +66,7 @@ Status: Personal proof of concept. The repository includes the implementation, p
 
 ### Spotify Insight Pipeline
 
-Connecting customer feedback to product priorities and inspectable evidence.
+Turns 244,582 customer reviews into product priorities linked to the original evidence.
 
 A large review dataset can produce an impressive chart without a trustworthy product recommendation. Topic labels are judgments, review volume is not the same as harm, and a priority score can hide uncertainty. I wanted to connect raw feedback to a recommendation that a reader could inspect, challenge, and trace back to the original reviews.
 
@@ -72,7 +80,7 @@ Status: Completed analysis subset. The dashboard and repository expose saved res
 
 ### Personal Recruiting System
 
-A reusable workflow connecting discovery, company research, and evidence-backed preparation.
+Coordinates job discovery, company research, and application drafts with Codex skills and Notion.
 
 Job discovery, company research, relationship notes, and resume preparation often become separate activities. Two roles at one company can lead to duplicate research; a new chat can lose the last decision; a polished draft can drift beyond the candidate’s actual experience. The product problem was continuity and evidence, not the absence of another application.
 
@@ -84,181 +92,163 @@ Status: Reference implementation. The public repository contains a fictional dem
 
 [Full case study](projects/personal-recruiting-system.html) · [Repository](https://github.com/hieu-nguyen-nth/personal-recruiting-system)
 
+### Local Knowledge Wiki
+
+Builds a searchable Obsidian wiki and answers questions with local Gemma, retrieval, and source citations.
+
+Status: Local prototype · runs offline after setup.
+
+[Code and approach](https://github.com/hieu-nguyen-nth/personal-wiki-local-gemma-rag)
+
 ## Selected professional stories
 
-### Cake by VPBank — Advance AI-first banking and the product team’s operating model
+### Cake by VPBank — Set the direction for Cake’s first customer-facing AI features
 
-Challenge: Payment details often arrive in chat messages or images. Moving them into a banking app meant manually retyping account details and amounts.
+Challenge: Cake needed a concrete direction for customer-facing AI: which banking tasks to simplify, which ideas to prototype, and what to prioritize before committing to delivery.
 
-My contribution: I drove the text/image transfer experience that extracts payment information into a structured draft. The product keeps customer review and authorization as explicit steps; voice banking remained a separate roadmap and prototype track.
+My contribution: I used competitor benchmarking to identify and prioritize three features around simpler customer journeys. I worked with Data Science to make the concepts tangible through prototypes and brought the roadmap to leadership for approval.
 
-Result: The production text/image transfer feature achieved approximately 80% correct prefilling. I enabled 10+ PMs to use AI-assisted prototyping and automation, reducing PM preparation effort by roughly 50%; prototypes that previously took hours could be prepared in about 30 minutes. Voice banking remained a research/prototype track.
+Result: Leadership approved the roadmap for three customer-facing AI features, supported by competitor benchmarking and prototypes developed with Data Science.
 
-- Translated strategy into two roadmaps: Defined a customer-product track for transfer assistance and voice-banking exploration, alongside an internal track for prototypes, PRDs, tickets, and product coordination. Kept production capabilities distinct from research.
-- Started from an everyday behavior: Customers receive payment details in chats and screenshots. I framed the product around removing re-entry, rather than adding an open-ended banking chatbot.
-- Drew the AI boundary: Separated input interpretation and transaction drafting from banking validation and customer authorization. Voice banking stayed on a research/prototype track.
-- Made prototypes reviewable: Supplied flows, component rules, typography, and interaction logic to AI-assisted prototyping; brought working drafts to engineers for refinement.
-- Scaled the method across the team: Created PRD and ticket workflows using PM-supplied context, including Jira publishing through MCP. Trained 10+ PMs; prototypes that took hours could be prepared in roughly 30 minutes.
+- Benchmarked the opportunity: Compared competitor approaches to customer-facing AI and used that work to identify opportunities to simplify banking tasks.
+- Prioritized three features: Turned the opportunity set into a focused roadmap, connecting the proposed features to the customer experience they should improve.
+- Prototyped with Data Science: Partnered with Data Science to explore the proposed capabilities and support the leadership review with prototypes.
 
 [Full decision story](stories/cake-ai.html)
 
-### Cake by VPBank — Launch stock trading within a broader investment strategy
+### Cake by VPBank — Let Risk deploy controls in hours across product lines
 
-Challenge: Cake’s investment offer was narrow, and an existing fund partnership was approaching its end. Customers were interested in more asset classes, but disconnected partner products would fragment their experience.
+Challenge: Risk controls were spread across product teams. A policy change depended on engineering work and release schedules, making it difficult for Risk to respond quickly across product lines.
 
-My contribution: I shaped a broader investment proposition, then prioritized stock trading as the first launch. I led the roadmap, partner integration, and delivery while designing the customer experience around a platform that could add specialist partners over time.
+My contribution: I designed a real-time risk engine with the Risk team, translating operational workflows and data models into configurable controls they could operate across products.
 
-Result: The investment launch contributed an estimated $100K in annual revenue. The stock-trading launch was the first step; the broader multi-asset roadmap was phased rather than all launched together.
+Result: Fraud-control deployment fell from days to hours. The configurable tools served product lines with 1M monthly active users.
 
-- Reframed the replacement decision: An ending fund partnership exposed a broader gap. I assessed market trends, competitor offers, and prior product behavior instead of sourcing another isolated investment widget.
-- Defined one experience over specialist partners: Proposed a centralized customer-facing investment layer, with licensed partners providing the capabilities underneath.
-- Sequenced a focused first launch: Prioritized securities account opening, funding, trading, market information, and watchlists. Broader portfolio features and other asset classes stayed in later phases.
-- Made cross-company delivery concrete: Mapped identity, account creation, orders, callbacks, reconciliation, and responsibility with the partner; translated the work into wireframes, requirements, milestones, and launch priorities.
-
-[Full decision story](stories/cake-investment.html)
-
-### Cake by VPBank — Give Risk a control plane, not an engineering queue
-
-Challenge: Policy changes depended on product and engineering releases, leaving Risk waiting days to respond to emerging patterns.
-
-My contribution: I worked with Risk to translate operational policies and data models into configurable controls, aligning backend, mobile, web, and operations teams around a shared platform.
-
-Result: Fraud controls could be deployed in about an hour instead of days, protecting products serving 700K+ monthly active users.
-
-- Interviewed the internal customer: Reviewed existing engines and Risk workflows to see where policy changes became engineering requests and release dependencies.
-- Changed ownership of the bottleneck: Translated policies and data variables into configurable rules, so Risk could operate controls rather than queue every change with a product team.
-- Prototyped the control plane: Built an admin prototype and aligned backend, mobile, web portal, card, Risk, and customer-service teams on the operating workflow.
-- Protected the first release: Prioritized rule and policy management. Kept investigation tooling and broader event aggregation on a follow-on path instead of delaying the core capability.
+- Mapped the operating workflow: Reviewed existing engines and Risk workflows to identify where policy changes became engineering requests and release dependencies.
+- Made policies configurable: Translated policy logic and required data into tools for configuring rules, rather than treating every change as a separate product release.
+- Aligned delivery across products: Prototyped the admin experience and coordinated backend, mobile, web, card, and operations teams around the shared engine.
 
 [Full decision story](stories/cake-risk.html)
 
-### Cake by VPBank — Build a travel business on an embeddable mini-app platform
+### Cake by VPBank — Expand investment products around a multi-asset proposition
 
-Challenge: Separate partner SDKs fragmented the travel experience and left Cake dependent on provider interfaces, release cycles, and distribution economics.
+Challenge: Cake’s investment proposition was narrow, and an existing fund partnership was approaching its end. Expanding into more assets required specialist partners, regulatory alignment, and a customer journey that could work within core banking limitations.
 
-My contribution: I reframed the opportunity as a travel-commerce business with a shared customer journey. I led partner solution design, product requirements, architecture, and launch around a mini-app that could release independently and be embedded across distribution channels.
+My contribution: I shaped a broader investment proposition and sequenced stock trading as the first launch. I connected market and customer opportunities with the regulated partner model and the technical constraints of the bank.
 
-Result: The in-app travel launch generated $45K in new revenue in its first six months. Its embeddable mini-app architecture enabled independent releases and distribution across banks and partners.
+Result: The expansion acquired 6K+ accounts in one month, with an estimated $100K annual revenue uplift. The broader multi-asset proposition was phased; not every asset class launched at once.
 
-- Challenged the SDK-host model: Separate supplier interfaces and release schedules limited control of the journey. I combined market opportunity, customer needs, performance, and partner issues into the business case.
-- Chose what Cake should own: Kept discovery, booking, payment, and the customer journey under Cake’s control, while integrating specialist inventory through backend adapters.
-- Designed for more than one host: Used an embeddable mini-app and common booking model so travel releases could move independently of the native banking app and support other distribution channels.
-- Kept the launch focused: Led partner solution design, wireframes, requirements, and readiness around a flights MVP. Sequenced additional services and post-booking capabilities later.
+- Defined the expansion opportunity: Assessed market trends, competitor offerings, and customer behavior to move beyond replacing a single investment product.
+- Worked through regulatory and core constraints: Aligned the proposed journey and partner responsibilities with regulatory requirements and existing core banking capabilities.
+- Led the partner-to-launch path: Secured partnerships and coordinated account opening, funding, integration requirements, and launch priorities. Stock trading was the first step in the broader roadmap.
+
+[Full decision story](stories/cake-investment.html)
+
+### Cake by VPBank — Build a travel platform for multiple partners and channels
+
+Challenge: Cake offered travel through partner SDKs, leaving the experience tied to supplier interfaces and release schedules. Entering the $4B travel-booking market more deliberately required control of the customer journey and a model that could support multiple suppliers and channels.
+
+My contribution: I reframed travel as a platform Cake could operate and distribute. An embeddable mini-app could own the booking journey while integrating specialist suppliers, and separate travel releases from the native banking app.
+
+Result: The travel expansion drove 20% growth in value-added services revenue and supported credit-card cross-sell. The mini-app platform enabled multi-partner and cross-channel distribution.
+
+- Connected opportunity to the business model: Combined market potential, customer needs, existing performance, and partner issues into a case for expanding the travel proposition.
+- Designed for partners and channels: Defined a shared journey and booking model with specialist suppliers behind it. Used a mini-app architecture to support multi-partner and cross-channel distribution.
+- Led the launch and portfolio connection: Drove partner solution design, requirements, architecture, and launch readiness, connecting travel booking to value-added services and credit-card cross-sell.
 
 [Full decision story](stories/cake-travel.html)
 
-### Fundiin — Build a scalable multi-lender platform
+### Cake by VPBank — Make AI-assisted payments useful at consumer scale
 
-Challenge: A limited funding model put a ceiling on growth. Another one-off lender connection would add capacity while leaving the same integration problem for the next partner.
+Challenge: An AI payment feature needed to fit an everyday banking task. Customers had to understand what the system had extracted, review the payment, and authorize it without unnecessary steps or uncertainty.
 
-My contribution: I led the business case, product design, and launch of a standardized loan model with a scalable partner-integration layer. We launched with one lender while designing the shared foundations for additional institutions.
+My contribution: I focused on the customer journey: simplify the path from payment information to a reviewable transaction, make the result transparent, and preserve explicit customer review and authorization.
 
-Result: The launch expanded monthly funding capacity from $2M to $20M across three financial institutions. The platform now connects 5+ lenders. Funding capacity measures available capital, not actual monthly disbursement.
+Result: AI-assisted payments scaled to 500K transactions through simpler, more transparent journeys. The work gained media interest and awards for innovation.
 
-- Located the real growth ceiling: Customer demand could not grow the business without capital. I studied lender structures and translated funding concentration into a platform business case.
-- Defined common models and partner boundaries: Led product design around a shared internal loan model, matching and routing, and institution-specific adapters instead of rebuilding core flows for each lender.
-- Worked through the money movement: Aligned banks, payment providers, Finance, Legal, Risk, and Engineering on disbursement, repayment, fees, accounting entries, and reconciliation.
-- Protected delivery when knowledge was leaving: Mapped critical components threatened by engineering attrition and escalated a continuity plan to the CEO and CTO. Retained enough domain knowledge to finish delivery and transfer context.
+- Redesigned the payment journey: Worked on the steps customers followed to use AI-assisted payments, reducing friction between providing payment information and reviewing the transaction.
+- Made the AI output clear: Kept extracted payment information visible and reviewable so customers could understand and correct the draft before authorizing it.
+- Carried the feature into adoption: Connected the journey redesign to use of AI-assisted payments at scale, rather than stopping at a prototype or a feature announcement.
+
+[Full decision story](stories/cake-ai-adoption.html)
+
+### Fundiin — Expand loan funding through a scalable multi-lender platform
+
+Challenge: Fundiin’s growth was constrained by the capacity of its funding relationships. Adding institutions one at a time without a common loan model would make each integration and operating process harder to maintain.
+
+My contribution: I led the business case and product design for a multi-lender platform, standardizing loan models and integration capabilities while accounting for the requirements of different financial institutions.
+
+Result: Monthly loan funding capacity grew 10×, from $2M to $20M, through the platform and integrations across three financial institutions.
+
+- Built the business case: Connected the funding constraint to the capacity the business needed and the product capabilities required to support more institutions.
+- Standardized the lending model: Defined common loan models and integration requirements that could support multiple funding partners.
+- Led integrations and launch: Coordinated the product design and launch across three financial institutions, connecting commercial requirements with technical and operating workflows.
 
 [Full decision story](stories/fundiin-lenders.html)
 
-### Fundiin — Launch a new credit behavior through familiar QR payments
+### Fundiin — Find a new credit use case among existing low-risk borrowers
 
-Challenge: Merchant-by-merchant integrations limited where customers could use Fundiin credit. Everyday QR payments offered a broader way to reach them.
+Challenge: Existing low-risk borrowers had credit needs beyond the use cases Fundiin already served. The opportunity was to offer a useful new way to use credit without asking customers to adopt an unfamiliar payment behavior.
 
-My contribution: I led discovery, the business case, roadmap, and launch of QR Pay-Later. We reused the existing lending core for the MVP to test demand before investing in a larger platform rebuild.
+My contribution: I identified the underserved borrower opportunity and launched QR Pay-Later on national payment rails. Familiar QR payments provided the interaction model for a new credit product.
 
-Result: The product attracted 20K users in its first month and reached 50% of company loan volume within eight months.
+Result: The product tripled monthly active users and reached 50% of company loan volume within eight months.
 
-- Identified the distribution constraint: Merchant-by-merchant installment acceptance limited everyday use. I combined QR payment behavior, competitor research, and customer discovery to test a broader credit interaction.
-- Tested the behavior before rebuilding: Chose an MVP on the existing lending core, accepting flexibility limits to learn whether customers would understand and use QR-based credit.
-- Connected experience and risk: Defined scanning, eligible offers, clear terms, and confirmation while working with leadership on risk appetite and launch decisions.
-- Gave junior colleagues real ownership: Coached research, the business case, product artifacts, and developer coordination while remaining accountable for direction and cross-functional delivery.
+- Identified the borrower opportunity: Used customer discovery to understand an untapped use case among existing low-risk borrowers and frame the product opportunity.
+- Designed around familiar payment rails: Connected the lending experience to QR payments on national rails, defining how customers would access and use the credit product.
+- Owned the path from discovery to launch: Led product vision, roadmap, and cross-functional delivery to bring a new credit behavior into use.
 
 [Full decision story](stories/fundiin-qr.html)
 
-### Fundiin — Redesign the core while the business keeps running
+### Fundiin — Overhaul the lending core while the business keeps running
 
-Challenge: Separate channel flows duplicated rules and fragmented data. The inherited lending core was becoming a constraint on new products and growth.
+Challenge: The lending core needed to support growth while existing operations continued. A redesign affected workflows and dependencies across five departments, making migration and rollout part of the product problem.
 
-My contribution: I led a 25-person team through a hybrid build-versus-buy strategy: own the differentiating lending logic, integrate standardized KYC and payment services, and migrate in phases instead of replacing everything at once.
+My contribution: I led the overhaul from requirements through migration and rollout, aligning the departments around a shared operating model and sequencing the transition alongside the running business.
 
-Result: The redesign enabled 4× loan-volume growth, reduced operating costs by 30%, and halved product time-to-market.
+Result: The overhaul supported 4× revenue volume, reduced operating costs by 30%, and halved time-to-market.
 
-- Reconstructed the inherited system: Worked through app, web, partner, and operational flows with the teams to identify duplicated rules, fragmented state, and constraints on repeated borrowing.
-- Chose a hybrid build-and-integrate approach: Kept differentiating lending logic in-house; integrated standardized identity and payment services behind common interfaces instead of building every component.
-- Turned the target into owned workstreams: Aligned new engineering leadership, assigned component work to product colleagues, and resolved dependencies across the 25-person cross-functional group.
-- Made migration an operating decision: Sequenced the transition while aligning Operations, Finance, and Accounting on data and readiness. The business had to keep running as its foundation changed.
+- Connected requirements across departments: Aligned Engineering, Accounting, Business Development, Operations, and other stakeholders around the workflows and requirements the core needed to support.
+- Led the infrastructure redesign: Translated operating needs into the core platform scope and coordinated the dependencies across the affected teams.
+- Planned migration and rollout: Carried ownership beyond requirements into the transition, making migration and rollout part of the delivery plan.
 
 [Full decision story](stories/fundiin-core.html)
 
-### Fundiin — Scale risk screening with ML and human judgment
+### Fundiin — Design Fundiin’s first ML underwriting product with Risk and Data Science
 
-Challenge: Static risk rules were hard to maintain and missed combinations of signals, while manual review limited operational capacity. Automating decisions required clear error tradeoffs and a workflow Risk could trust.
+Challenge: Manual underwriting work had to keep pace with a $2M monthly loan portfolio. Applying Fundiin’s first ML model required a clear role in the underwriting process and criteria for evaluating whether it was useful to Risk.
 
-My contribution: I aligned Risk, Data Science, and Engineering on business goals, decision thresholds, and review boundaries. We used AutoML for the first iteration, validated in shadow mode, and staged the rollout while retaining human review for uncertain cases.
+My contribution: I led the product design with Risk and Data Science: define evaluation criteria, the workflow around model output, and the rollout strategy. Data Science owned model development; my role connected the capability to underwriting decisions and operations.
 
-Result: ML-based screening reduced manual-review workload by 50% across a $2M monthly lending portfolio. Data Science owned model development; my contribution connected business framing, evaluation, workflow design, and deployment.
+Result: Manual underwriting workload was halved across the $2M monthly loan portfolio.
 
-- Aligned on the cost of errors: Brought Risk, Data Science, and Engineering together around prediction targets, precision/coverage tradeoffs, and the customer and financial costs of wrong decisions.
-- Chose speed to learning over a custom stack: With limited data-science capacity, selected AutoML for the first iteration. Data Science owned model training; I connected business features, policy constraints, and the operating workflow.
-- Challenged misleading offline performance: Asked whether proposed signals would have existed at the original decision time, surfacing potential information leakage without treating later-known outcomes as usable inputs.
-- Validated before changing customer decisions: Ran alongside the existing process in shadow mode for roughly two to three months, inspected disagreements, then staged rollout with human review for uncertain cases.
+- Defined success with Risk and Data Science: Established evaluation criteria against the underwriting task so the first model could be assessed in the context of the work it needed to support.
+- Designed the underwriting workflow: Defined how model output would enter the operating process and how human review fit around it.
+- Planned the rollout: Worked with Risk and Data Science on the rollout strategy, connecting model evaluation to operational adoption.
 
 [Full decision story](stories/fundiin-ml-risk.html)
 
-### ZaloPay · VNG — Open a new cross-border product in six months
+### Fundiin — Make loan data ready for a national credit-bureau partnership
 
-Challenge: ZaloPay’s domestic wallet needed new partner, compliance, settlement, and operational capabilities to support inbound international remittances.
+Challenge: A partnership with the National Credit Bureau required Fundiin’s loan-data models and regulatory reporting to support the relationship. This made the underlying data design part of the partnership opportunity.
 
-My contribution: I led a 20-person cross-functional team across Engineering, Design, Compliance, Operations, and Marketing, aligning the customer journey with a partnership-led operating model.
+My contribution: I connected partnership requirements to the product and data work, redesigning loan-data models and regulatory reporting so Fundiin could establish the credit-bureau relationship.
 
-Result: We launched a new remittance product and revenue stream in six months, establishing infrastructure for cross-border transfers.
+Result: The work secured Vietnam’s first fintech partnership with the National Credit Bureau and unlocked 10 new financial-institution partnerships. It also contributed to 70% lower bad debt.
 
-- Chose the ecosystem boundary: Assessed partner reach and market opportunity. Used overseas partners for origination while extending ZaloPay’s domestic wallet, bank connectivity, and payout capabilities.
-- Mapped the complete service: Connected partner onboarding, fund flows, compliance, settlement, reconciliation, recipient payout, and support rather than treating launch as an API handoff.
-- Stepped into a coordination gap: Created one integrated plan when surrounding program ownership was stretched. Made dependencies, resource needs, and decisions requiring senior sponsorship explicit.
-- Aligned teams beyond my reporting line: Led delivery across engineering squads, design, legal, compliance, operations, finance, and business while keeping product and program responsibilities clear.
+- Connected the partnership to data requirements: Identified the loan-data and reporting work needed to support the National Credit Bureau partnership.
+- Redesigned models and reporting: Led changes to the loan-data models and regulatory reporting rather than treating the partnership as a commercial agreement alone.
+- Secured the partnership foundation: Brought the data and reporting work together with the partnership effort, creating a basis for further financial-institution relationships.
 
-[Full decision story](stories/zalo-remittance.html)
+[Full decision story](stories/fundiin-credit-bureau.html)
 
-### ZaloPay · VNG — Build enterprise integrations around reusable payment capabilities
+### Fundiin — Build analytics around the decisions teams need to make
 
-Challenge: Enterprise partners had different needs for collecting payments, sending payouts, and reserving funds before final settlement.
+Challenge: Fundiin already collected some data, but tracking had developed through ad hoc logging rather than a deliberate analytics plan. Teams relied on the real-time operational database, and data extraction usually required a developer. The CEO maintained a large Excel analysis, while Product and other teams had limited access to analysis or had to wait for someone to prepare it. Collecting more logs alone would not establish which questions the data needed to answer.
 
-My contribution: I led B2B product and API integrations across partners including Google, ByteDance, Grab, and Lazada, translating business needs into product flows and cross-company delivery plans.
+My contribution: I treated analytics as a product for internal users. I started with the goals and decisions Product and leadership wanted to make, then worked backward to the metrics, cohorts, events, and properties those questions required. This made the collection plan and dashboard scope follow business questions instead of the fields that happened to be available in the operational database.
 
-Result: Across the enterprise portfolio, ride-hailing transactions grew 50%, payout volume grew 40%, and integrations acquired 100K users. These are portfolio results, not a claim that every partner delivered every metric.
-
-- Translated business models into payment flows: Worked with Business and Sales on partner opportunities, pitches, requirements, and solution design. Collection, disbursement, and pre-authorization needed different product models.
-- Avoided forcing payouts into a collection model: Defined the money-out journey with fund-flow, ledger, finance, and accounting requirements, rather than treating it as reversed checkout.
-- Built shared capabilities with explicit exceptions: Used common contracts and integration sequences where appropriate, while separating partner-specific experience and compliance requirements.
-- Owned the path to a working launch: Coordinated documentation, testing, partner readiness, operating contacts, go-live, and monitoring across both companies. Results describe the portfolio, not every named partner individually.
-
-[Full decision story](stories/zalo-apis.html)
-
-### ZaloPay · VNG — Find the real payment friction through data and customer interviews
-
-Challenge: Payment conversion showed users dropping out, but the aggregate funnel could not distinguish customer confusion, missing events, and technical failures across partner flows.
-
-My contribution: I combined SQL and Python analysis with 20+ customer interviews and usability testing. The research challenged an initial layout hypothesis and exposed downstream device-related reliability issues, changing what we prioritized before further UX experiments.
-
-Result: The work improved payment conversion by 20% through instrumentation fixes, customer insight, and 10 A/B-tested funnel experiments.
-
-- Fixed the measurement before optimizing: Found incomplete instrumentation and partner-flow errors. Added missing events and segmented the funnel by partner, step, device, and failure behavior with SQL and Python.
-- Used research to test the explanation: Combined 20+ customer interviews with usability testing. A drop-off chart could locate a problem, but customer accounts and observed behavior helped explain it.
-- Abandoned the layout hypothesis: Evidence pointed to intermittent downstream failures across a wider range of devices. I redirected attention to reliability before asking for another screen redesign.
-- Experimented after diagnosing the blockers: Led 10 A/B-tested changes across content, information hierarchy, CTA placement, button treatment, and flow simplification, contributing to the 20% conversion improvement.
-
-[Full decision story](stories/zalo-payment-conversion.html)
-
-### Fundiin — Build product analytics around the decisions teams need to make
-
-Challenge: Product tracking had grown through ad hoc logs and queries against the operational database. Leadership relied on manual Excel analysis, while other teams depended on developers to extract and interpret data.
-
-My contribution: I started with the questions Product and leadership needed to answer, then defined event-tracking conventions, cohort definitions, and dashboard requirements. I worked with Engineering on implementation and built self-serve SQL dashboards with guidance teams could use.
-
-Result: Standardized collection and self-serve SQL dashboards reduced product decision-making time by 40%. Product and leadership teams could track performance and prioritize improvements with shared definitions and less dependence on developer-led data extraction.
+Result: Standardized data collection and self-service SQL dashboards cut decision-making time by 40%. Product and senior leadership could independently track performance and prioritize improvements.
 
 - Started with the decisions: Worked from the goals and questions Product and leadership needed to answer before deciding what additional data to collect. This replaced an approach driven by whichever logs and database fields were already available.
 - Defined a tracking convention: Specified which events and properties should be recorded, what they were intended to measure, and how cohort definitions related to the analysis. The convention gave teams a shared basis for tracking and interpretation.
@@ -267,6 +257,62 @@ Result: Standardized collection and self-serve SQL dashboards reduced product de
 - Made the data understandable to other teams: Documented the tracked events, cohort conventions, and available data. That guidance helped teams use the analysis and reduced their reliance on developer-led extraction for routine decisions.
 
 [Full decision story](stories/fundiin-analytics.html)
+
+### Fundiin — Grow product capability through PM development and partner initiatives
+
+Challenge: Fundiin’s product capability needed to grow alongside its platform and partner work. Recruiting and training PMs, and shaping external initiatives, were part of building that capability.
+
+My contribution: I scaled recruiting and training frameworks, mentored five PMs, and led partner initiatives with Visa and Google Accelerator. I worked on product scope from the terms-negotiation stage through execution.
+
+Result: The work earned the Rising Star Award and combined five PMs mentored with recruiting, training, and partner-initiative leadership.
+
+- Scaled recruiting and training: Developed PM recruiting and training frameworks to support the growing product organization.
+- Mentored five PMs: Worked directly with five PMs to develop their product capability alongside the organization’s delivery responsibilities.
+- Carried partner initiatives through execution: Led initiatives with Visa and Google Accelerator, connecting terms negotiation to product scope and execution.
+
+[Full decision story](stories/fundiin-leadership.html)
+
+### ZaloPay · VNG — Launch ZaloPay’s first cross-border remittance product
+
+Challenge: ZaloPay had domestic wallet infrastructure but no cross-border remittance product. Entering a $16B market required partnerships, fund flows, legal and finance alignment, technology delivery, and go-to-market planning to function as one service.
+
+My contribution: I led a 30+ member group across Business, Legal, Finance, and Engineering. The product used partners for international reach while extending ZaloPay’s domestic wallet and payout capabilities.
+
+Result: ZaloPay’s first cross-border remittance product launched in six months, opening a new revenue stream in a $16B market.
+
+- Defined the partner-led service: Connected overseas partner reach with domestic wallet, bank connectivity, recipient payout, and operating requirements.
+- Aligned a 30+ member team: Coordinated Business, Legal, Finance, and Engineering across partnership decisions, dependencies, and technology delivery.
+- Led delivery through GTM: Mapped compliance, settlement, reconciliation, recipient support, and launch readiness into one plan, carrying the product through go-to-market.
+
+[Full decision story](stories/zalo-remittance.html)
+
+### ZaloPay · VNG — Turn enterprise partner needs into shared payment APIs
+
+Challenge: Enterprise partners needed different money-movement capabilities: collecting payments, sending payouts, and reserving funds before final settlement. Each partner’s business model had to translate into a usable product and integration path.
+
+My contribution: I defined collection, payout, and pre-authorization APIs, managed pitches, and led integrations with Google, ByteDance, Grab, and Lazada. Shared capabilities provided a foundation while partner-specific needs remained explicit.
+
+Result: Across the enterprise portfolio, ride-hailing transactions grew 50%, payout volume grew 40%, and the integrations acquired 100K users. These are portfolio results, not separate claims for each named partner.
+
+- Connected pitches to solution design: Worked through partner opportunities and business models, translating the commercial conversation into the right payment capability.
+- Defined three API product areas: Shaped collection, payout, and pre-authorization flows, including the fund-flow, ledger, and operating requirements behind them.
+- Led integrations to launch: Coordinated requirements, documentation, testing, partner readiness, go-live, and operating contacts across both companies.
+
+[Full decision story](stories/zalo-apis.html)
+
+### ZaloPay · VNG — Improve conversion by finding the actual payment failure
+
+Challenge: The payment journey lost users between intent and completion. Looking only at aggregate conversion hid different causes: incomplete instrumentation, errors in partner-specific flows, and genuine customer confusion. A drop on a chart told us where to investigate, but did not explain what needed to change.
+
+My contribution: I combined SQL and Python product-health analysis with more than 30 customer interviews and usability testing. The research challenged an initial layout hypothesis: segmented behavior and customer accounts pointed to downstream reliability issues, changing what we prioritized before further UX experiments.
+
+Result: Payment conversion improved by 20% across 15+ partners through product-health analysis, 30+ customer interviews, 10 A/B-tested experiments, and new feature releases.
+
+- Fixed measurement and segmented the funnel: Repaired missing events and analyzed product health by partner, journey step, device, and failure behavior using SQL and Python.
+- Tested the explanation with customers: Conducted 30+ customer interviews and paired that insight with usability testing. The evidence challenged the initial layout explanation and redirected attention to reliability.
+- Experimented and shipped changes: Executed 10 A/B-tested funnel experiments and drove feature releases, connecting the diagnosed problems to improvements across 15+ partners.
+
+[Full decision story](stories/zalo-payment-conversion.html)
 
 ## Interests
 

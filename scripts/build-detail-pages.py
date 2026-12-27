@@ -42,16 +42,22 @@ for i,st in enumerate(p['career_stories']):
 md=f'# Hieu Nguyen\n\n{p["headline"]}\n\n{p["introduction"]}\n\n{p["about"]}\n\n## Professional background\n\n'
 for x in p['experience']:md+=f'### {x["organization"]}\n\n{x["role"]} | {x["period"]}\n\n{x["summary"]}\n\n'
 md+='## Education\n\n'
-for x in p['education']:md+=f'### {x["school"]}\n\n{x["degree"]} | {x["graduation"]}\n\n{x["focus"]}\n\n'
+for x in p['education']:
+ md+=f'### {x["school"]}\n\n{x["degree"]} | {x["graduation"]}\n\n{x["focus"]}\n\n'
+ if x.get('source_url'):md+=f'[{x["source_label"]}]({x["source_url"]}) · [University]({x["school_url"]})\n\n'
 md+='## Independent projects\n\n'
 for x in p['projects']:md+=f'### {x["title"]}\n\n{x["summary"]}\n\n{x["problem"]}\n\n{x["approach"]}\n\nStack: {", ".join(x["stack"])}.\n\nStatus: {x["status"]}. {x["evidence"]}\n\n[Full case study]({x["detail_page"]}) · [Repository]({x["repo"]})\n\n'
+for x in p.get('additional_projects',[]):
+ md+=f'### {x["title"]}\n\n{x["summary"]}\n\nStatus: {x["status"]}.\n\n[Code and approach]({x["repo"]})\n\n'
 md+='## Selected professional stories\n\n'
 for x in p['career_stories']:md+=f'### {x["company"]} — {x["title"]}\n\nChallenge: {x["problem"]}\n\nMy contribution: {x["decision"]}\n\nResult: {x["outcome"]}\n\n' + ''.join(f'- {title}: {copy}\n' for title,copy in x.get('actions',[])) + f'\n[Full decision story]({x["detail_page"]})\n\n'
 md+='## Interests\n\n'+', '.join(p['interests'])+'\n\n## Links\n\n'+'\n'.join(f'- {k.title()}: {v}' for k,v in p['links'].items())+'\n\n'+p['content_note']+'\n'
 (R/'profile.md').write_text(md);(R/'content/profile.json').write_text(json.dumps(p,indent=2,ensure_ascii=False)+'\n')
 index=re.sub(r'(<pre id="profile-text"[^>]*>).*?(</pre>)',lambda m:m[1]+E(md)+m[2],index,flags=re.S)
 (R/'index.html').write_text(index)
-(R/'llms.txt').write_text('# Hieu Nguyen\n\nProduct leader working across AI products, platforms, and new ventures. Berkeley Haas MBA, May 2028.\n\n## Profiles\n\n- [Text profile](profile.md)\n- [Structured profile](content/profile.json)\n\n## Independent project case studies\n\n'+''.join(f'- [{x["title"]}]({x["detail_page"]}): problem, tools, human/AI/code roles, system flow, decisions, and outcome.\n' for x in p['projects'])+'\n## Professional decision stories\n\n'+''.join(f'- [{x["company"]}: {x["title"]}]({x["detail_page"]})\n' for x in p['career_stories'])+'\nUse repository links for detailed implementation evidence. Distinguish professional work from independent projects and aspirations from achieved outcomes.\n')
+(R/'llms.txt').write_text('# Hieu Nguyen\n\nProduct leader working across AI products, platforms, and new ventures. Berkeley Haas MBA, May 2028.\n\n## Profiles\n\n- [Text profile](profile.md)\n- [Structured profile](content/profile.json)\n\n## Independent project case studies\n\n'+''.join(f'- [{x["title"]}]({x["detail_page"]}): problem, tools, human/AI/code roles, system flow, decisions, and outcome.\n' for x in p['projects'])+'\n## Professional decision stories\n\n'+''.join(f'- [{x["company"]}: {x["title"]}]({x["detail_page"]})\n' for x in p['career_stories'])+'\n## Education\n\n'+''.join(f'- {x["school"]}: {x["degree"]}, {x["graduation"]}. '+(f'[{x["source_label"]}]({x["source_url"]})' if x.get('source_url') else '')+'\n' for x in p['education'])+'\nUse repository links for detailed implementation evidence. Distinguish professional work from independent projects and aspirations from achieved outcomes.\n')
+llms_file=R/'llms.txt'
+llms_file.write_text('\n'.join(line.rstrip() for line in llms_file.read_text().splitlines())+'\n')
 print(f'Built {len(p["projects"])} project case studies and {len(p["career_stories"])} career stories; linked expansions and synchronized profile sources.')
 
 # Keep the reading experience in sync with the same career-story evidence.
