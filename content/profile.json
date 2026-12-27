@@ -14,14 +14,16 @@
       "degree": "Master of Business Administration",
       "graduation": "May 2028",
       "focus": "A global perspective on AI-native products, business models, and scaling across markets. Building research and decision tools alongside the MBA.",
-      "short_school": "Berkeley Haas"
+      "short_school": "Berkeley Haas",
+      "logo": "assets/organizations/berkeley.png"
     },
     {
       "school": "National Economics University, Hanoi",
       "degree": "Bachelor, Marketing Management",
       "graduation": "June 2021",
       "focus": "Marketing taught me to connect customer needs with product and business decisions. I apply that foundation to product design, pricing, quality, distribution, promotion, and monetization.",
-      "short_school": "National Economics University"
+      "short_school": "National Economics University",
+      "logo": "assets/organizations/neu.png"
     },
     {
       "school": "Fulbright University Vietnam",
@@ -32,7 +34,8 @@
       "school_url": "https://fulbright.edu.vn/",
       "source_url": "https://fulbright.edu.vn/nguyen-trung-hieu-on-fulbrights-community",
       "source_label": "My reflection on the co-design year",
-      "education_type": "Co-design experience"
+      "education_type": "Co-design experience",
+      "logo": "assets/organizations/fulbright.jpg"
     }
   ],
   "experience": [

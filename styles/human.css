@@ -57,3 +57,5 @@ body:not(.personal-home)>footer{max-width:1120px;padding:1.25rem 2rem;border-top
 @media(min-width:800px){.project-grid>.personal-project:nth-last-child(-n+2){border-bottom:0;padding-bottom:0}}
 @media(max-width:799px){.project-grid{grid-template-columns:1fr;gap:.75rem}.project-grid>.personal-project{grid-template-columns:minmax(0,1fr) 100px;gap:1rem;padding-bottom:.7rem}.project-grid>.project-text-only{grid-template-columns:1fr}.project-grid>.personal-project:last-child{border-bottom:0;padding-bottom:0}.project-grid .project-snapshot img{height:72px}.school-grid{grid-template-columns:1fr;gap:.9rem}}
 @media(max-width:390px){.project-grid>.personal-project{grid-template-columns:1fr}.project-grid .project-snapshot{display:none}}
+
+.school-identity{display:flex;align-items:center;gap:.6rem;margin-bottom:.3rem}.school-identity h3{margin:0}.school-logo{display:block;width:30px;height:30px;flex:0 0 30px;object-fit:contain;border-radius:3px;background:white}.resume-education .school-identity h3{margin:0}
